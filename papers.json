@@ -1,5 +1,29 @@
 [
   {
+    "title": "Expanding the Clinical Applications of the Closed\u2010Loop Balloon\u2013Stent Technique: Coronary Perforation and Saphenous Vein Graft Occlusion",
+    "link": "https://onlinelibrary.wiley.com/doi/10.1002/ccd.71026?af=R",
+    "doi": "10.1002/ccd.71026",
+    "journal": "Catheter Cardiovasc Interv",
+    "date": "Nov 27, 2026",
+    "date_ts": 1795785682.0,
+    "tags": [
+      "Other"
+    ],
+    "hot": false
+  },
+  {
+    "title": "End\u2010Organ Dysfunction and Postprocedural Perfusion Pressure in Relation to Mortality After Mitral Transcatheter Edge\u2010to\u2010Edge Repair",
+    "link": "https://onlinelibrary.wiley.com/doi/10.1002/ccd.71070?af=R",
+    "doi": "10.1002/ccd.71070",
+    "journal": "Catheter Cardiovasc Interv",
+    "date": "Nov 27, 2026",
+    "date_ts": 1795785415.0,
+    "tags": [
+      "Other"
+    ],
+    "hot": false
+  },
+  {
     "title": "Left Atrial Appendage Occlusion Versus Direct Oral Anticoagulation in Atrial Fibrillation Without Prior Major Bleeding",
     "link": "https://onlinelibrary.wiley.com/doi/10.1002/ccd.70985?af=R",
     "doi": "10.1002/ccd.70985",
@@ -6050,30 +6074,6 @@
     "tags": [
       "ACS",
       "PCI"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Hybrid TAV-in-TAV With Low Valve Implantation and Bilateral Snorkel Stenting",
-    "link": "https://www.sciencedirect.com/science/article/pii/S1936879826022065?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "JACC: Cardiovasc Interventions",
-    "date": "Sep 30, 2026",
-    "date_ts": 1790743466.454724,
-    "tags": [
-      "Other"
-    ],
-    "hot": false
-  },
-  {
-    "title": "The Missing Variable: Intramural Hematoma Decompression Status",
-    "link": "https://www.sciencedirect.com/science/article/pii/S1936879826022041?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "JACC: Cardiovasc Interventions",
-    "date": "Sep 30, 2026",
-    "date_ts": 1790743466.454686,
-    "tags": [
-      "Other"
     ],
     "hot": false
   }
