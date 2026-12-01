@@ -1,5 +1,126 @@
 [
   {
+    "title": "Combined ischaemia and vulnerable plaque percutaneous coronary intervention to reduce cardiovascular events: design and rationale of the COMBINE-INTERVENE Trial",
+    "link": "https://doi.org/10.4244/eij-d-26-00702",
+    "doi": "10.4244/eij-d-26-00702",
+    "journal": "EuroIntervention",
+    "date": "Dec 01, 2026",
+    "date_ts": 1796083200.0,
+    "tags": [
+      "PCI"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Sexual function and betablockers after myocardial infarction: the REDUCE-AMI trial",
+    "link": "https://doi.org/10.1093/eurheartj/ehag944",
+    "doi": "10.1093/eurheartj/ehag944",
+    "journal": "European Heart Journal",
+    "date": "Dec 01, 2026",
+    "date_ts": 1796083200.0,
+    "tags": [
+      "ACS"
+    ],
+    "hot": false
+  },
+  {
+    "title": "The silent threat: delayed cardiac tamponade caused by intrapericardial haematoma after coronary artery bypass grafting",
+    "link": "https://doi.org/10.1093/eurheartj/ehag943",
+    "doi": "10.1093/eurheartj/ehag943",
+    "journal": "European Heart Journal",
+    "date": "Dec 01, 2026",
+    "date_ts": 1796083200.0,
+    "tags": [
+      "Other"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Angiographic No\u2010Reflow in ST\u2010Segment\u2013Elevation Myocardial Infarction Treated With Primary Percutaneous Coronary Intervention or a Pharmacoinvasive Strategy: Incidence and Prognostic Implications",
+    "link": "https://onlinelibrary.wiley.com/doi/10.1002/ccd.71073?af=R",
+    "doi": "10.1002/ccd.71073",
+    "journal": "Catheter Cardiovasc Interv",
+    "date": "Nov 30, 2026",
+    "date_ts": 1796045642.0,
+    "tags": [
+      "ACS",
+      "PCI"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Cost\u2010Effectiveness Analysis Comparing Polymer Free Paclitaxel Eluting Stent to Bare Metal Stent in Femoropopliteal Lesions: Final Insights From the BATTLE Randomized Controlled Trial",
+    "link": "https://onlinelibrary.wiley.com/doi/10.1002/ccd.71063?af=R",
+    "doi": "10.1002/ccd.71063",
+    "journal": "Catheter Cardiovasc Interv",
+    "date": "Nov 30, 2026",
+    "date_ts": 1796045008.0,
+    "tags": [
+      "Other"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Two Roads, One Future: Choosing Your Path in Interventional Cardiology",
+    "link": "https://onlinelibrary.wiley.com/doi/10.1002/ccd.71064?af=R",
+    "doi": "10.1002/ccd.71064",
+    "journal": "Catheter Cardiovasc Interv",
+    "date": "Nov 30, 2026",
+    "date_ts": 1796026491.0,
+    "tags": [
+      "Other"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Loss of Pulse Pressure During Microaxial Flow Pump Support: A Signal That Cannot Be Read Without Mean Arterial Pressure",
+    "link": "https://onlinelibrary.wiley.com/doi/10.1002/ccd.71045?af=R",
+    "doi": "10.1002/ccd.71045",
+    "journal": "Catheter Cardiovasc Interv",
+    "date": "Nov 30, 2026",
+    "date_ts": 1796023681.0,
+    "tags": [
+      "Other"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Clinical Presentation, Management, and Outcomes of Congenital Portosystemic Shunts in Children: A Single\u2010Center Experience",
+    "link": "https://onlinelibrary.wiley.com/doi/10.1002/ccd.71047?af=R",
+    "doi": "10.1002/ccd.71047",
+    "journal": "Catheter Cardiovasc Interv",
+    "date": "Nov 30, 2026",
+    "date_ts": 1796021631.0,
+    "tags": [
+      "ACS"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Modified Snare\u2013Loop and Catheter\u2010Assisted Retrieval of an Embolized Hydra Valve During Transcatheter Aortic Valve Implantation: A Case Report",
+    "link": "https://onlinelibrary.wiley.com/doi/10.1002/ccd.71053?af=R",
+    "doi": "10.1002/ccd.71053",
+    "journal": "Catheter Cardiovasc Interv",
+    "date": "Nov 30, 2026",
+    "date_ts": 1796021571.0,
+    "tags": [
+      "Structural"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Coronary Artery Perforation During Contemporary Complex PCI: An Anatomy\u2010 and Mechanism\u2010Based Practical Review With Illustrative Institutional Cases",
+    "link": "https://onlinelibrary.wiley.com/doi/10.1002/ccd.71046?af=R",
+    "doi": "10.1002/ccd.71046",
+    "journal": "Catheter Cardiovasc Interv",
+    "date": "Nov 30, 2026",
+    "date_ts": 1796021476.0,
+    "tags": [
+      "PCI"
+    ],
+    "hot": false
+  },
+  {
     "title": "Expanding the Clinical Applications of the Closed\u2010Loop Balloon\u2013Stent Technique: Coronary Perforation and Saphenous Vein Graft Occlusion",
     "link": "https://onlinelibrary.wiley.com/doi/10.1002/ccd.71026?af=R",
     "doi": "10.1002/ccd.71026",
@@ -5953,127 +6074,6 @@
     "date_ts": 1790743466.45508,
     "tags": [
       "Other"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Residual Mitral Regurgitation as a Long-Term Predictor of Mortality After Mitral TEER",
-    "link": "https://www.sciencedirect.com/science/article/pii/S1936879826021667?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "JACC: Cardiovasc Interventions",
-    "date": "Sep 30, 2026",
-    "date_ts": 1790743466.455049,
-    "tags": [
-      "Structural"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Beyond the Grade: Residual Mitral Regurgitation and Long-Term Prognosis After Transcatheter Edge-to-Edge Repair",
-    "link": "https://www.sciencedirect.com/science/article/pii/S1936879826022004?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "JACC: Cardiovasc Interventions",
-    "date": "Sep 30, 2026",
-    "date_ts": 1790743466.455017,
-    "tags": [
-      "Structural"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Transcatheter Patent Ductus Arteriosus Closure in Extremely Premature Infants: Transition to the Bedside",
-    "link": "https://www.sciencedirect.com/science/article/pii/S1936879826021734?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "JACC: Cardiovasc Interventions",
-    "date": "Sep 30, 2026",
-    "date_ts": 1790743466.454985,
-    "tags": [
-      "Other"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Clinical Performance and Reproducibility of the LIRA Method for TAVR in Bicuspid Anatomy: The SUBLIME Study",
-    "link": "https://www.sciencedirect.com/science/article/pii/S1936879826019734?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "JACC: Cardiovasc Interventions",
-    "date": "Sep 30, 2026",
-    "date_ts": 1790743466.454955,
-    "tags": [
-      "Structural"
-    ],
-    "hot": false
-  },
-  {
-    "title": "LIRA-Guided Supra-Annular Sizing for TAVR in Bicuspid Aortic Valve Disease: Reproducible, But Is it Enough?",
-    "link": "https://www.sciencedirect.com/science/article/pii/S1936879826019746?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "JACC: Cardiovasc Interventions",
-    "date": "Sep 30, 2026",
-    "date_ts": 1790743466.454925,
-    "tags": [
-      "Structural"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Intraprocedural Left Atrial Pressure Monitoring and Clinical Outcomes in Patients Undergoing Mitral Transcatheter Edge-to-Edge Repair",
-    "link": "https://www.sciencedirect.com/science/article/pii/S193687982602203X?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "JACC: Cardiovasc Interventions",
-    "date": "Sep 30, 2026",
-    "date_ts": 1790743466.454889,
-    "tags": [
-      "Other"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Acute Management of Periprocedural Stroke Following Transcatheter Aortic Valve Replacement",
-    "link": "https://www.sciencedirect.com/science/article/pii/S1936879826022016?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "JACC: Cardiovasc Interventions",
-    "date": "Sep 30, 2026",
-    "date_ts": 1790743466.454858,
-    "tags": [
-      "Structural"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Incomplete Endothelialization of a Fifth-Generation Balloon-Expandable Transcatheter Heart Valve Skirt Associated With Hemolysis",
-    "link": "https://www.sciencedirect.com/science/article/pii/S193687982602073X?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "JACC: Cardiovasc Interventions",
-    "date": "Sep 30, 2026",
-    "date_ts": 1790743466.454823,
-    "tags": [
-      "Other"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Transfemoral TAVR With a 35-mm Myval Valve in an Extremely Large Aortic Annulus Using Intentional Undersizing",
-    "link": "https://www.sciencedirect.com/science/article/pii/S1936879826021722?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "JACC: Cardiovasc Interventions",
-    "date": "Sep 30, 2026",
-    "date_ts": 1790743466.454791,
-    "tags": [
-      "Structural"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Revascularization of Cabrol Graft Thrombosis Presenting as STEMI in Young Adult After Redo Bentall Procedure",
-    "link": "https://www.sciencedirect.com/science/article/pii/S1936879826019710?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "JACC: Cardiovasc Interventions",
-    "date": "Sep 30, 2026",
-    "date_ts": 1790743466.454758,
-    "tags": [
-      "ACS",
-      "PCI"
     ],
     "hot": false
   }
