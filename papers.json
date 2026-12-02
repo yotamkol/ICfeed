@@ -1,5 +1,17 @@
 [
   {
+    "title": "Non\u2010Iodinated Contrast Strategy for TAVR Using Gadolinium: A Case Report",
+    "link": "https://onlinelibrary.wiley.com/doi/10.1002/ccd.71069?af=R",
+    "doi": "10.1002/ccd.71069",
+    "journal": "Catheter Cardiovasc Interv",
+    "date": "Dec 02, 2026",
+    "date_ts": 1796189602.0,
+    "tags": [
+      "Structural"
+    ],
+    "hot": false
+  },
+  {
     "title": "Combined ischaemia and vulnerable plaque percutaneous coronary intervention to reduce cardiovascular events: design and rationale of the COMBINE-INTERVENE Trial",
     "link": "https://doi.org/10.4244/eij-d-26-00702",
     "doi": "10.4244/eij-d-26-00702",
@@ -6062,18 +6074,6 @@
     "date_ts": 1790743466.45511,
     "tags": [
       "PCI"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Aortic Leaflet Modification: How Do We Part the Sea?",
-    "link": "https://www.sciencedirect.com/science/article/pii/S1936879826021990?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "JACC: Cardiovasc Interventions",
-    "date": "Sep 30, 2026",
-    "date_ts": 1790743466.45508,
-    "tags": [
-      "Other"
     ],
     "hot": false
   }
