@@ -1,5 +1,198 @@
 [
   {
+    "title": "IVUS or Angiography to Guide Complex High-Risk PCI",
+    "link": "https://www.nejm.org/doi/full/10.1056/NEJMc2609390?af=R&rss=currentIssue",
+    "doi": "10.1056/NEJMc2609390",
+    "journal": "NEJM",
+    "date": "Dec 04, 2026",
+    "date_ts": 1796343813.70676,
+    "tags": [
+      "PCI",
+      "Imaging"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Head-to-Head Comparison of Latest Intracoronary Imaging Modalities",
+    "link": "https://www.sciencedirect.com/science/article/pii/S193687982602933X?dgcid=rss_sd_all",
+    "doi": null,
+    "journal": "JACC: Cardiovasc Interventions",
+    "date": "Dec 04, 2026",
+    "date_ts": 1796343813.365784,
+    "tags": [
+      "Other"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Bilateral Radial \u201cClothesline\u201d Wire\u2013Assisted Retrieval of a Jailed Coronary Guiding Catheter During Tall-in-Tall TAV-in-TAV",
+    "link": "https://www.sciencedirect.com/science/article/pii/S1936879826029249?dgcid=rss_sd_all",
+    "doi": null,
+    "journal": "JACC: Cardiovasc Interventions",
+    "date": "Dec 04, 2026",
+    "date_ts": 1796343813.365751,
+    "tags": [
+      "Other"
+    ],
+    "hot": false
+  },
+  {
+    "title": "From Intent to Implementation: A Representation Action Plan Framework for Cardiovascular Device Studies",
+    "link": "https://www.sciencedirect.com/science/article/pii/S1936879826029274?dgcid=rss_sd_all",
+    "doi": null,
+    "journal": "JACC: Cardiovasc Interventions",
+    "date": "Dec 04, 2026",
+    "date_ts": 1796343813.365721,
+    "tags": [
+      "Other"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Novel Transcatheter Mitral Repair With a Subvalvular Spacer Device After Failed Transcatheter Mitral Edge-to-Edge Repair",
+    "link": "https://www.sciencedirect.com/science/article/pii/S1936879826029146?dgcid=rss_sd_all",
+    "doi": null,
+    "journal": "JACC: Cardiovasc Interventions",
+    "date": "Dec 04, 2026",
+    "date_ts": 1796343813.365688,
+    "tags": [
+      "Structural"
+    ],
+    "hot": false
+  },
+  {
+    "title": "A Hybrid Surgical-Transcatheter Approach for Failed Bioprosthetic Valves: The SURPLUS Technique",
+    "link": "https://www.sciencedirect.com/science/article/pii/S1936879826031328?dgcid=rss_sd_all",
+    "doi": null,
+    "journal": "JACC: Cardiovasc Interventions",
+    "date": "Dec 04, 2026",
+    "date_ts": 1796343813.365546,
+    "tags": [
+      "Other"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Periprocedural life threatening complications of transcatheter aortic valve implantation: temporal trends in a French nationwide study",
+    "link": "https://doi.org/10.1093/eurheartj/ehag833",
+    "doi": "10.1093/eurheartj/ehag833",
+    "journal": "European Heart Journal",
+    "date": "Dec 03, 2026",
+    "date_ts": 1796256000.0,
+    "tags": [
+      "Structural"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Ruling in takotsubo does not rule out acute coronary syndrome",
+    "link": "https://doi.org/10.1093/eurheartj/ehag929",
+    "doi": "10.1093/eurheartj/ehag929",
+    "journal": "European Heart Journal",
+    "date": "Dec 03, 2026",
+    "date_ts": 1796256000.0,
+    "tags": [
+      "ACS"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Issue Information",
+    "link": "https://onlinelibrary.wiley.com/doi/10.1002/ccd.71072?af=R",
+    "doi": "10.1002/ccd.71072",
+    "journal": "Catheter Cardiovasc Interv",
+    "date": "Dec 02, 2026",
+    "date_ts": 1796222620.0,
+    "tags": [
+      "Other"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Second Perclose device before or after large-bore sheath insertion in transcatheter aortic valve implantation: access-site complications and closure device failure",
+    "link": "https://doi.org/10.25270/jic/26.00287",
+    "doi": "10.25270/jic/26.00287",
+    "journal": "J Invasive Cardiology",
+    "date": "Dec 02, 2026",
+    "date_ts": 1796169600.0,
+    "tags": [
+      "Structural"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Response to: emergency cardiac surgery after percutaneous coronary intervention: from incidence to time-to-rescue",
+    "link": "https://doi.org/10.25270/jic/26.00430",
+    "doi": "10.25270/jic/26.00430",
+    "journal": "J Invasive Cardiology",
+    "date": "Dec 02, 2026",
+    "date_ts": 1796169600.0,
+    "tags": [
+      "PCI"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Emergency cardiac surgery after percutaneous coronary intervention: from incidence to time-to-rescue",
+    "link": "https://doi.org/10.25270/jic/26.00350",
+    "doi": "10.25270/jic/26.00350",
+    "journal": "J Invasive Cardiology",
+    "date": "Dec 02, 2026",
+    "date_ts": 1796169600.0,
+    "tags": [
+      "PCI"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Beyond the plaque surface: high-resolution complementary metal-oxide-semiconductor angioscopy of disrupted aortic plaques",
+    "link": "https://doi.org/10.25270/jic/26.00421",
+    "doi": "10.25270/jic/26.00421",
+    "journal": "J Invasive Cardiology",
+    "date": "Dec 01, 2026",
+    "date_ts": 1796083200.0,
+    "tags": [
+      "Other"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Differential pulmonary blood flow assessment during cardiac catheterization in congenital heart disease: early experience with AneurysmFlow",
+    "link": "https://doi.org/10.25270/jic/26.00294",
+    "doi": "10.25270/jic/26.00294",
+    "journal": "J Invasive Cardiology",
+    "date": "Dec 01, 2026",
+    "date_ts": 1796083200.0,
+    "tags": [
+      "Other"
+    ],
+    "hot": false
+  },
+  {
+    "title": "The effect of ultrasound-assisted catheter-directed thrombolysis on clinical outcomes in patients presenting with acute intermediate-risk pulmonary embolism: a real-world, propensity score-weighted analysis",
+    "link": "https://doi.org/10.25270/jic/26.00340",
+    "doi": "10.25270/jic/26.00340",
+    "journal": "J Invasive Cardiology",
+    "date": "Nov 25, 2026",
+    "date_ts": 1795564800.0,
+    "tags": [
+      "Other"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Snare-assisted intraneurysmal rendezvous for crossing complex aortic coarctation with multiple aneurysms",
+    "link": "https://doi.org/10.25270/jic/26.00411",
+    "doi": "10.25270/jic/26.00411",
+    "journal": "J Invasive Cardiology",
+    "date": "Nov 24, 2026",
+    "date_ts": 1795478400.0,
+    "tags": [
+      "Other"
+    ],
+    "hot": false
+  },
+  {
     "title": "Non\u2010Iodinated Contrast Strategy for TAVR Using Gadolinium: A Case Report",
     "link": "https://onlinelibrary.wiley.com/doi/10.1002/ccd.71069?af=R",
     "doi": "10.1002/ccd.71069",
@@ -5880,200 +6073,6 @@
     "date_ts": 1790859079.0,
     "tags": [
       "Structural"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Biventricular Pressure\u2010Volume Loop Analysis in an LVAD Patient Optimized With Impella RP Flex",
-    "link": "https://onlinelibrary.wiley.com/doi/10.1002/ccd.70929?af=R",
-    "doi": "10.1002/ccd.70929",
-    "journal": "Catheter Cardiovasc Interv",
-    "date": "Oct 01, 2026",
-    "date_ts": 1790838000.0,
-    "tags": [
-      "Devices"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Evaluating Intracoronary Imaging-Guided PCI: Balancing Evidence Synthesis and Exploration of Heterogeneity",
-    "link": "https://www.sciencedirect.com/science/article/pii/S0735109726076394?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "JACC",
-    "date": "Oct 02, 2026",
-    "date_ts": 1790916422.42788,
-    "tags": [
-      "PCI"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Balloon\u2010Stopper Retrieval and Peripheral Parking After Inadvertent Ostial Right Coronary Stent Deployment",
-    "link": "https://onlinelibrary.wiley.com/doi/10.1002/ccd.70932?af=R",
-    "doi": "10.1002/ccd.70932",
-    "journal": "Catheter Cardiovasc Interv",
-    "date": "Sep 30, 2026",
-    "date_ts": 1790762805.0,
-    "tags": [
-      "PCI"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Advancing Hemodynamic Understanding in High-Risk PCI: A Critical Appraisal of the CHIP-BCIS3 Hemodynamic Substudy",
-    "link": "https://www.sciencedirect.com/science/article/pii/S0735109726073808?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "JACC",
-    "date": "Oct 01, 2026",
-    "date_ts": 1790830612.496616,
-    "tags": [
-      "PCI"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Rescue Cutting Balloon Angioplasty for Heavily Calcified Carotid Artery Stenosis: A Case Report and Narrative Review",
-    "link": "https://onlinelibrary.wiley.com/doi/10.1002/ccd.70898?af=R",
-    "doi": "10.1002/ccd.70898",
-    "journal": "Catheter Cardiovasc Interv",
-    "date": "Sep 30, 2026",
-    "date_ts": 1790754657.0,
-    "tags": [
-      "PCI"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Extracorporeal Membrane Oxygenation\u2010Supported Aspiration Thrombectomy and Catheter\u2010Directed Thrombolysis for Massive Pulmonary Artery and Inferior Vena Cava Thrombosis in a Neonate",
-    "link": "https://onlinelibrary.wiley.com/doi/10.1002/ccd.70926?af=R",
-    "doi": "10.1002/ccd.70926",
-    "journal": "Catheter Cardiovasc Interv",
-    "date": "Sep 30, 2026",
-    "date_ts": 1790744606.0,
-    "tags": [
-      "Other"
-    ],
-    "hot": false
-  },
-  {
-    "title": "PICS Live Case Demonstrations: Five\u2010Year Review of a Collaborative Experience",
-    "link": "https://onlinelibrary.wiley.com/doi/10.1002/ccd.70915?af=R",
-    "doi": "10.1002/ccd.70915",
-    "journal": "Catheter Cardiovasc Interv",
-    "date": "Sep 30, 2026",
-    "date_ts": 1790743894.0,
-    "tags": [
-      "Other"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Transcatheter Aortic Valve Replacement Facilitates Anti\u2010Cancer Therapy Continuity and Improves Survival in Cancer Patients",
-    "link": "https://onlinelibrary.wiley.com/doi/10.1002/ccd.70924?af=R",
-    "doi": "10.1002/ccd.70924",
-    "journal": "Catheter Cardiovasc Interv",
-    "date": "Sep 30, 2026",
-    "date_ts": 1790743025.0,
-    "tags": [
-      "Structural"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Diagnostic Agreement and Threshold Correspondence Between Resting Full\u2010Cycle Ratio and Nicorandil\u2010Based Fractional Flow Reserve in Intermediate Coronary Stenosis: A Prospective Single\u2010Center Registry",
-    "link": "https://onlinelibrary.wiley.com/doi/10.1002/ccd.70933?af=R",
-    "doi": "10.1002/ccd.70933",
-    "journal": "Catheter Cardiovasc Interv",
-    "date": "Sep 30, 2026",
-    "date_ts": 1790742237.0,
-    "tags": [
-      "Imaging"
-    ],
-    "hot": false
-  },
-  {
-    "title": "The No\u2010Reflow Phenomenon as an Independent Predictor of Contrast\u2010Induced Acute Kidney Injury and Mortality in STEMI Patients Undergoing Primary PCI",
-    "link": "https://onlinelibrary.wiley.com/doi/10.1002/ccd.70904?af=R",
-    "doi": "10.1002/ccd.70904",
-    "journal": "Catheter Cardiovasc Interv",
-    "date": "Sep 29, 2026",
-    "date_ts": 1790689599.0,
-    "tags": [
-      "ACS",
-      "PCI"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Exploring Hemodynamic Differences in Patients With Discordant FFR\u2212iFR Using Reservoir\u2013Excess Pressure Analysis",
-    "link": "https://onlinelibrary.wiley.com/doi/10.1002/ccd.70851?af=R",
-    "doi": "10.1002/ccd.70851",
-    "journal": "Catheter Cardiovasc Interv",
-    "date": "Sep 29, 2026",
-    "date_ts": 1790682763.0,
-    "tags": [
-      "Imaging"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Long\u2010Term Outcomes of Patients With Suspected Angina Pectoris Following Clinical Decision\u2010Making Guided by ATP\u2010FFR Versus Nicorandil\u2010FFR",
-    "link": "https://onlinelibrary.wiley.com/doi/10.1002/ccd.70907?af=R",
-    "doi": "10.1002/ccd.70907",
-    "journal": "Catheter Cardiovasc Interv",
-    "date": "Sep 29, 2026",
-    "date_ts": 1790682560.0,
-    "tags": [
-      "Other"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Editorial Board",
-    "link": "https://www.sciencedirect.com/science/article/pii/S1936879826023381?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "JACC: Cardiovasc Interventions",
-    "date": "Sep 30, 2026",
-    "date_ts": 1790743466.455201,
-    "tags": [
-      "Other"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Drug-Coated Balloon PCI for Bypass Graft Lesions: Stentless Restoration of Surgical Patency",
-    "link": "https://www.sciencedirect.com/science/article/pii/S1936879826021679?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "JACC: Cardiovasc Interventions",
-    "date": "Sep 30, 2026",
-    "date_ts": 1790743466.45517,
-    "tags": [
-      "PCI"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Stenting Technique and Clinical Outcome in True Bifurcation PCI: Insights From the OCTOBER Trial",
-    "link": "https://www.sciencedirect.com/science/article/pii/S1936879826020728?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "JACC: Cardiovasc Interventions",
-    "date": "Sep 30, 2026",
-    "date_ts": 1790743466.455141,
-    "tags": [
-      "PCI",
-      "Imaging"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Leaving Little or Nothing Behind: Goals and Challenges for Stent-Sparing Strategies in Coronary Bifurcation PCI",
-    "link": "https://www.sciencedirect.com/science/article/pii/S1936879826022934?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "JACC: Cardiovasc Interventions",
-    "date": "Sep 30, 2026",
-    "date_ts": 1790743466.45511,
-    "tags": [
-      "PCI"
     ],
     "hot": false
   }
