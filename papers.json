@@ -1,5 +1,54 @@
 [
   {
+    "title": "Wenckebach Rate Identifies More Low-Risk Patients After Transcatheter Aortic Valve Replacement Than a Binary Pacing Result",
+    "link": "https://www.sciencedirect.com/science/article/pii/S1936879826030888?dgcid=rss_sd_all",
+    "doi": null,
+    "journal": "JACC: Cardiovasc Interventions",
+    "date": "Dec 05, 2026",
+    "date_ts": 1796453206.724483,
+    "tags": [
+      "Structural"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Continuous Aspiration Thrombectomy With Blood Return for Intermediate-Risk Pulmonary Embolism: ENGULF Study Results",
+    "link": "https://www.sciencedirect.com/science/article/pii/S1936879826029286?dgcid=rss_sd_all",
+    "doi": null,
+    "journal": "JACC: Cardiovasc Interventions",
+    "date": "Dec 05, 2026",
+    "date_ts": 1796453206.724451,
+    "tags": [
+      "Other"
+    ],
+    "hot": false
+  },
+  {
+    "title": "A Novel 1-Shot Kissing Drug-Coated Balloon Technique for Percutaneous Coronary Intervention in Bifurcation Lesions",
+    "link": "https://www.sciencedirect.com/science/article/pii/S1936879826029341?dgcid=rss_sd_all",
+    "doi": null,
+    "journal": "JACC: Cardiovasc Interventions",
+    "date": "Dec 05, 2026",
+    "date_ts": 1796453206.724284,
+    "tags": [
+      "PCI"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Impact of Frailty on Long\u2010Term Outcomes of Cardiogenic Shock Secondary to Acute Myocardial Infarction",
+    "link": "https://onlinelibrary.wiley.com/doi/10.1002/ccd.71051?af=R",
+    "doi": "10.1002/ccd.71051",
+    "journal": "Catheter Cardiovasc Interv",
+    "date": "Dec 04, 2026",
+    "date_ts": 1796372834.0,
+    "tags": [
+      "ACS",
+      "Devices"
+    ],
+    "hot": false
+  },
+  {
     "title": "IVUS or Angiography to Guide Complex High-Risk PCI",
     "link": "https://www.nejm.org/doi/full/10.1056/NEJMc2609390?af=R&rss=currentIssue",
     "doi": "10.1056/NEJMc2609390",
@@ -6025,54 +6074,6 @@
     "date_ts": 1790812800.0,
     "tags": [
       "Other"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Remodelling of distal coronary vessels in chronic total occlusions",
-    "link": "https://doi.org/10.4244/eij-d-26-00326",
-    "doi": "10.4244/eij-d-26-00326",
-    "journal": "EuroIntervention",
-    "date": "Oct 01, 2026",
-    "date_ts": 1790812800.0,
-    "tags": [
-      "PCI"
-    ],
-    "hot": false
-  },
-  {
-    "title": "The Triglyceride\u2010Glucose Index Stratifies Cardiovascular Risk After PCI: A Cohort Study Identifying the Highest\u2010Risk Patients",
-    "link": "https://onlinelibrary.wiley.com/doi/10.1002/ccd.70925?af=R",
-    "doi": "10.1002/ccd.70925",
-    "journal": "Catheter Cardiovasc Interv",
-    "date": "Oct 01, 2026",
-    "date_ts": 1790862569.0,
-    "tags": [
-      "PCI"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Double Transeptal Puncture for SAPIEN M3 Transcatheter Mitral Valve Replacement: Initial Experience, Indications, and Technique",
-    "link": "https://onlinelibrary.wiley.com/doi/10.1002/ccd.70935?af=R",
-    "doi": "10.1002/ccd.70935",
-    "journal": "Catheter Cardiovasc Interv",
-    "date": "Oct 01, 2026",
-    "date_ts": 1790859662.0,
-    "tags": [
-      "Structural"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Beyond the Valve: A Tailored Distal Snaring Strategy for Complex Arterial and Venous Nose Cone Entrapment During Transfemoral TAVI and TricValve Implantation",
-    "link": "https://onlinelibrary.wiley.com/doi/10.1002/ccd.70934?af=R",
-    "doi": "10.1002/ccd.70934",
-    "journal": "Catheter Cardiovasc Interv",
-    "date": "Oct 01, 2026",
-    "date_ts": 1790859079.0,
-    "tags": [
-      "Structural"
     ],
     "hot": false
   }
