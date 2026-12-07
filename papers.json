@@ -1,5 +1,89 @@
 [
   {
+    "title": "Letter: When does the clock start in BETULA?",
+    "link": "https://doi.org/10.4244/eij-d-26-01093",
+    "doi": "10.4244/eij-d-26-01093",
+    "journal": "EuroIntervention",
+    "date": "Dec 01, 2026",
+    "date_ts": 1796083200.0,
+    "tags": [
+      "Other"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Reply: When does the clock start in BETULA?",
+    "link": "https://doi.org/10.4244/eij-d-26-01134",
+    "doi": "10.4244/eij-d-26-01134",
+    "journal": "EuroIntervention",
+    "date": "Dec 01, 2026",
+    "date_ts": 1796083200.0,
+    "tags": [
+      "Other"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Percutaneous treatment of ostial circumflex lesions: the 20th consensus document from the European Bifurcation Club",
+    "link": "https://doi.org/10.4244/eij-d-26-00593",
+    "doi": "10.4244/eij-d-26-00593",
+    "journal": "EuroIntervention",
+    "date": "Dec 01, 2026",
+    "date_ts": 1796083200.0,
+    "tags": [
+      "Other"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Microvascular resistance reserve and myocardial mass",
+    "link": "https://doi.org/10.4244/eij-d-26-00813",
+    "doi": "10.4244/eij-d-26-00813",
+    "journal": "EuroIntervention",
+    "date": "Dec 01, 2026",
+    "date_ts": 1796083200.0,
+    "tags": [
+      "Other"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Intracoronary optical coherence tomography-near-infrared autofluorescence imaging reveals new features of coronary atherosclerosis pathobiology",
+    "link": "https://doi.org/10.4244/eij-e-26-00016",
+    "doi": "10.4244/eij-e-26-00016",
+    "journal": "EuroIntervention",
+    "date": "Dec 01, 2026",
+    "date_ts": 1796083200.0,
+    "tags": [
+      "Imaging"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Clinical evaluation of a combined optical coherence tomography and near-infrared autofluorescence imaging catheter",
+    "link": "https://doi.org/10.4244/eij-d-26-00249",
+    "doi": "10.4244/eij-d-26-00249",
+    "journal": "EuroIntervention",
+    "date": "Dec 01, 2026",
+    "date_ts": 1796083200.0,
+    "tags": [
+      "Imaging"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Crystalline versus amorphous paclitaxel-coated balloons for de novo coronary artery disease: a network meta-analysis of randomised trials",
+    "link": "https://doi.org/10.4244/eij-d-26-00915",
+    "doi": "10.4244/eij-d-26-00915",
+    "journal": "EuroIntervention",
+    "date": "Dec 01, 2026",
+    "date_ts": 1796083200.0,
+    "tags": [
+      "Other"
+    ],
+    "hot": false
+  },
+  {
     "title": "Wenckebach Rate Identifies More Low-Risk Patients After Transcatheter Aortic Valve Replacement Than a Binary Pacing Result",
     "link": "https://www.sciencedirect.com/science/article/pii/S1936879826030888?dgcid=rss_sd_all",
     "doi": null,
@@ -5989,91 +6073,6 @@
     "date_ts": 1791175633.766146,
     "tags": [
       "Structural"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Longitudinal progression of coronary calcium density on serial computed tomography",
-    "link": "https://doi.org/10.4244/eij-d-26-00382",
-    "doi": "10.4244/eij-d-26-00382",
-    "journal": "EuroIntervention",
-    "date": "Oct 01, 2026",
-    "date_ts": 1790812800.0,
-    "tags": [
-      "Other"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Cardiogenic shock with multivessel disease: should we leave non-culprit lesions unattended?",
-    "link": "https://doi.org/10.4244/eij-d-26-01084",
-    "doi": "10.4244/eij-d-26-01084",
-    "journal": "EuroIntervention",
-    "date": "Oct 01, 2026",
-    "date_ts": 1790812800.0,
-    "tags": [
-      "ACS",
-      "Devices"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Standardised versus visual assessment of device success after percutaneous coronary intervention",
-    "link": "https://doi.org/10.4244/eij-d-26-00413",
-    "doi": "10.4244/eij-d-26-00413",
-    "journal": "EuroIntervention",
-    "date": "Oct 01, 2026",
-    "date_ts": 1790812800.0,
-    "tags": [
-      "PCI"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Complexity of coronary artery disease in infarct-related cardiogenic shock and multivessel disease: a substudy of the DanGer Shock trial",
-    "link": "https://doi.org/10.4244/eij-d-26-00460",
-    "doi": "10.4244/eij-d-26-00460",
-    "journal": "EuroIntervention",
-    "date": "Oct 01, 2026",
-    "date_ts": 1790812800.0,
-    "tags": [
-      "Devices"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Beyond the visual estimate: standardising device success after PCI",
-    "link": "https://doi.org/10.4244/eij-d-26-01050",
-    "doi": "10.4244/eij-d-26-01050",
-    "journal": "EuroIntervention",
-    "date": "Oct 01, 2026",
-    "date_ts": 1790812800.0,
-    "tags": [
-      "PCI"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Reply: How firmly can single-vessel physiology anchor endotypeguided therapy in angina with non-obstructive coronary arteries?",
-    "link": "https://doi.org/10.4244/eij-d-26-00970",
-    "doi": "10.4244/eij-d-26-00970",
-    "journal": "EuroIntervention",
-    "date": "Oct 01, 2026",
-    "date_ts": 1790812800.0,
-    "tags": [
-      "Other"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Letter: How firmly can single-vessel physiology anchor endotypeguided therapy in angina with non-obstructive coronary arteries?",
-    "link": "https://doi.org/10.4244/eij-d-26-00948",
-    "doi": "10.4244/eij-d-26-00948",
-    "journal": "EuroIntervention",
-    "date": "Oct 01, 2026",
-    "date_ts": 1790812800.0,
-    "tags": [
-      "Other"
     ],
     "hot": false
   }
