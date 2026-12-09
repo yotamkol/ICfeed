@@ -1,5 +1,114 @@
 [
   {
+    "title": "Cardiovascular outcomes, all-cause readmission burden, and risk factors following type 1 acute myocardial infarction: a real-world United States claims database study",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0735109726104148?dgcid=rss_sd_all",
+    "doi": null,
+    "journal": "JACC",
+    "date": "Dec 09, 2026",
+    "date_ts": 1796811848.735616,
+    "tags": [
+      "ACS"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Ethnic disparities in acute myocardial infarction in the USA: a systematic review of risk factors and outcomes",
+    "link": "https://www.sciencedirect.com/science/article/pii/S073510972610415X?dgcid=rss_sd_all",
+    "doi": null,
+    "journal": "JACC",
+    "date": "Dec 09, 2026",
+    "date_ts": 1796811848.735577,
+    "tags": [
+      "ACS"
+    ],
+    "hot": false
+  },
+  {
+    "title": "When Can Patients Safely Resume Fasting After PCI? Evidence From a Multicenter Prospective Study",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0735109726104240?dgcid=rss_sd_all",
+    "doi": null,
+    "journal": "JACC",
+    "date": "Dec 09, 2026",
+    "date_ts": 1796811848.73547,
+    "tags": [
+      "PCI"
+    ],
+    "hot": false
+  },
+  {
+    "title": "High Prevalence of Coronary Inflammation Despite Low hsCRP in Clinically Stable Post-Myocardial Infarction Patients",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0735109726104896?dgcid=rss_sd_all",
+    "doi": null,
+    "journal": "JACC",
+    "date": "Dec 09, 2026",
+    "date_ts": 1796811848.734997,
+    "tags": [
+      "ACS"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Delayed Pulmonary Artery Pseudoaneurysm After Balloon Pulmonary Angioplasty",
+    "link": "https://www.sciencedirect.com/science/article/pii/S1936879826031213?dgcid=rss_sd_all",
+    "doi": null,
+    "journal": "JACC: Cardiovasc Interventions",
+    "date": "Dec 09, 2026",
+    "date_ts": 1796811847.834758,
+    "tags": [
+      "PCI"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Weekly Journal Scan: Bridging the gap between evidence and practice through the evaluation of P2Y12 inhibitor treatment policies after acute coronary syndromes",
+    "link": "https://doi.org/10.1093/eurheartj/ehag958",
+    "doi": "10.1093/eurheartj/ehag958",
+    "journal": "European Heart Journal",
+    "date": "Dec 08, 2026",
+    "date_ts": 1796688000.0,
+    "tags": [
+      "ACS",
+      "Pharmacology"
+    ],
+    "hot": false
+  },
+  {
+    "title": "A Delayed Post\u2013Myocardial Infarction Ventricular Septal Defect Diagnosed More Than 6 Months After Initial Infarct",
+    "link": "https://doi.org/10.1161/circulationaha.126.081826",
+    "doi": "10.1161/circulationaha.126.081826",
+    "journal": "Circulation",
+    "date": "Dec 08, 2026",
+    "date_ts": 1796688000.0,
+    "tags": [
+      "ACS"
+    ],
+    "hot": false
+  },
+  {
+    "title": "The Shifting Anatomy of the Patent Ducts Arteriosus Towards a New Paradigm for Unmet Needs",
+    "link": "https://onlinelibrary.wiley.com/doi/10.1002/ccd.71058?af=R",
+    "doi": "10.1002/ccd.71058",
+    "journal": "Catheter Cardiovasc Interv",
+    "date": "Dec 07, 2026",
+    "date_ts": 1796641436.0,
+    "tags": [
+      "Other"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Covered Stent Closure of Unroofed Coronary Sinus Atrial Septal Defect Using 3\u2010Dimensional Virtual Planning",
+    "link": "https://onlinelibrary.wiley.com/doi/10.1002/ccd.70971?af=R",
+    "doi": "10.1002/ccd.70971",
+    "journal": "Catheter Cardiovasc Interv",
+    "date": "Dec 07, 2026",
+    "date_ts": 1796636616.0,
+    "tags": [
+      "Structural"
+    ],
+    "hot": false
+  },
+  {
     "title": "Letter: When does the clock start in BETULA?",
     "link": "https://doi.org/10.4244/eij-d-26-01093",
     "doi": "10.4244/eij-d-26-01093",
@@ -5965,114 +6074,6 @@
     "date_ts": 1791382624.0,
     "tags": [
       "Other"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Prevalence of Unrecognized and Recognized Myocardial Infarction in the Rotterdam Study",
-    "link": "https://doi.org/10.1001/jamacardio.2026.4233",
-    "doi": "10.1001/jamacardio.2026.4233",
-    "journal": "JAMA Cardiology",
-    "date": "Oct 07, 2026",
-    "date_ts": 1791331200.0,
-    "tags": [
-      "ACS"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Long-Term Perspective on the Landscape of Recognized and Unrecognized Myocardial Infarction",
-    "link": "https://doi.org/10.1001/jamacardio.2026.4238",
-    "doi": "10.1001/jamacardio.2026.4238",
-    "journal": "JAMA Cardiology",
-    "date": "Oct 07, 2026",
-    "date_ts": 1791331200.0,
-    "tags": [
-      "ACS"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Acute and Delayed Mitral Annular Remodeling Following Transcatheter Edge\u2010to\u2010Edge Repair: An Echocardiographic Observational Study",
-    "link": "https://onlinelibrary.wiley.com/doi/10.1002/ccd.70928?af=R",
-    "doi": "10.1002/ccd.70928",
-    "journal": "Catheter Cardiovasc Interv",
-    "date": "Oct 06, 2026",
-    "date_ts": 1791284219.0,
-    "tags": [
-      "Other"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Sirolimus-coated Balloon Angioplasty for Femoropopliteal Artery Disease Without Tissue Loss: A Secondary Analysis of the SirPAD Trial",
-    "link": "https://www.sciencedirect.com/science/article/pii/S0735109726078617?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "JACC",
-    "date": "Oct 07, 2026",
-    "date_ts": 1791349446.569371,
-    "tags": [
-      "PCI"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Mechanical Thrombectomy Versus Anticoagulation Alone in Intermediate-High Risk PE: Improved Functional 90-Day Outcomes in STORM-PE RCT",
-    "link": "https://www.sciencedirect.com/science/article/pii/S1936879826023915?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "JACC: Cardiovasc Interventions",
-    "date": "Oct 07, 2026",
-    "date_ts": 1791349445.297085,
-    "tags": [
-      "Other"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Lipid Burden and Efficacy of Preventive PCI of Vulnerable Atherosclerotic Coronary Plaques: Post Hoc Analysis From the PREVENT Trial",
-    "link": "https://doi.org/10.1161/circulationaha.126.080384",
-    "doi": "10.1161/circulationaha.126.080384",
-    "journal": "Circulation",
-    "date": "Oct 06, 2026",
-    "date_ts": 1791244800.0,
-    "tags": [
-      "PCI"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Long\u2010Term Outcomes of iFR\u2010 Versus FFR\u2010Guided Coronary Physiology in Real\u2010World Clinical Practice",
-    "link": "https://onlinelibrary.wiley.com/doi/10.1002/ccd.70930?af=R",
-    "doi": "10.1002/ccd.70930",
-    "journal": "Catheter Cardiovasc Interv",
-    "date": "Oct 05, 2026",
-    "date_ts": 1791181493.0,
-    "tags": [
-      "Imaging"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Weekly Journal Scan: from TRICk to treat\u2014the first evidence of a clinical outcome benefit with transcatheter tricuspid valve intervention",
-    "link": "https://doi.org/10.1093/eurheartj/ehag780",
-    "doi": "10.1093/eurheartj/ehag780",
-    "journal": "European Heart Journal",
-    "date": "Oct 05, 2026",
-    "date_ts": 1791158400.0,
-    "tags": [
-      "Structural"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Hantavirus \u2014 Lessons Learned about Security and Solidarity",
-    "link": "https://www.nejm.org/doi/full/10.1056/NEJMp2611801?af=R&rss=currentIssue",
-    "doi": "10.1056/NEJMp2611801",
-    "journal": "NEJM",
-    "date": "Oct 05, 2026",
-    "date_ts": 1791175633.766146,
-    "tags": [
-      "Structural"
     ],
     "hot": false
   }
