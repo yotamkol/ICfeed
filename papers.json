@@ -1,5 +1,92 @@
 [
   {
+    "title": "The Valve before the Stent \u2014 Sequencing Coronary Revascularization and TAVI",
+    "link": "https://www.nejm.org/doi/full/10.1056/NEJMe2612574?af=R&rss=currentIssue",
+    "doi": "10.1056/NEJMe2612574",
+    "journal": "NEJM",
+    "date": "Dec 10, 2026",
+    "date_ts": 1796910169.360134,
+    "tags": [
+      "PCI",
+      "Structural"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Functional Coronary Angiography in STEMI",
+    "link": "https://www.nejm.org/doi/full/10.1056/NEJMc2613283?af=R&rss=currentIssue",
+    "doi": "10.1056/NEJMc2613283",
+    "journal": "NEJM",
+    "date": "Dec 10, 2026",
+    "date_ts": 1796910169.360031,
+    "tags": [
+      "ACS",
+      "Imaging"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Sinus Sequestration and Delayed Coronary Obstruction After Bioprosthetic Valve Fracture in Valve\u2010in\u2010Valve TAVI",
+    "link": "https://onlinelibrary.wiley.com/doi/10.1002/ccd.71077?af=R",
+    "doi": "10.1002/ccd.71077",
+    "journal": "Catheter Cardiovasc Interv",
+    "date": "Dec 10, 2026",
+    "date_ts": 1796889232.0,
+    "tags": [
+      "Structural"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Totally Endoscopic Mitral Valve Repair After Failed Transcatheter Edge\u2010to\u2010Edge Repair With the PASCAL Device",
+    "link": "https://onlinelibrary.wiley.com/doi/10.1002/ccd.71076?af=R",
+    "doi": "10.1002/ccd.71076",
+    "journal": "Catheter Cardiovasc Interv",
+    "date": "Dec 10, 2026",
+    "date_ts": 1796886304.0,
+    "tags": [
+      "Structural"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Prophylactic Mechanical Circulatory Support for High\u2010Risk Percutaneous Coronary Intervention Without Cardiogenic Shock",
+    "link": "https://onlinelibrary.wiley.com/doi/10.1002/ccd.71085?af=R",
+    "doi": "10.1002/ccd.71085",
+    "journal": "Catheter Cardiovasc Interv",
+    "date": "Dec 09, 2026",
+    "date_ts": 1796813183.0,
+    "tags": [
+      "PCI",
+      "Devices"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Bailout Left Bundle Branch Pacing in Early\u2010Onset Subclavian Vein Occlusion: Laser\u2010Assisted Recanalization via a \u201cSelf\u2010Anchored\u201d Bidirectional Traction Technique",
+    "link": "https://onlinelibrary.wiley.com/doi/10.1002/ccd.71086?af=R",
+    "doi": "10.1002/ccd.71086",
+    "journal": "Catheter Cardiovasc Interv",
+    "date": "Dec 09, 2026",
+    "date_ts": 1796812335.0,
+    "tags": [
+      "Other"
+    ],
+    "hot": false
+  },
+  {
+    "title": "A penetrating gastric ulcer mimicking myocardial infarction",
+    "link": "https://doi.org/10.1093/eurheartj/ehag1021",
+    "doi": "10.1093/eurheartj/ehag1021",
+    "journal": "European Heart Journal",
+    "date": "Dec 09, 2026",
+    "date_ts": 1796774400.0,
+    "tags": [
+      "ACS"
+    ],
+    "hot": false
+  },
+  {
     "title": "Cardiovascular outcomes, all-cause readmission burden, and risk factors following type 1 acute myocardial infarction: a real-world United States claims database study",
     "link": "https://www.sciencedirect.com/science/article/pii/S0735109726104148?dgcid=rss_sd_all",
     "doi": null,
@@ -5988,90 +6075,6 @@
     "journal": "Catheter Cardiovasc Interv",
     "date": "Oct 12, 2026",
     "date_ts": 1791780487.0,
-    "tags": [
-      "Other"
-    ],
-    "hot": false
-  },
-  {
-    "title": "REPLY: Virtual Native Enhancement of CMR for Myocardial Infarction Assessment",
-    "link": "https://www.sciencedirect.com/science/article/pii/S0735109726077107?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "JACC",
-    "date": "Oct 09, 2026",
-    "date_ts": 1791523057.206391,
-    "tags": [
-      "ACS"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Transcatheter Tricuspid-Valve Intervention for Severe Tricuspid Regurgitation",
-    "link": "https://www.nejm.org/doi/full/10.1056/NEJMe2611648?af=R&rss=currentIssue",
-    "doi": "10.1056/NEJMe2611648",
-    "journal": "NEJM",
-    "date": "Oct 09, 2026",
-    "date_ts": 1791523057.088377,
-    "tags": [
-      "Structural"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Advances in Systemic Treatment of Breast Cancer",
-    "link": "https://www.nejm.org/doi/full/10.1056/NEJMra2500695?af=R&rss=currentIssue",
-    "doi": "10.1056/NEJMra2500695",
-    "journal": "NEJM",
-    "date": "Oct 09, 2026",
-    "date_ts": 1791523057.088282,
-    "tags": [
-      "ACS"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Baseline invasive haemodynamics and treatment response to transcatheter tricuspid edge-to-edge repair: an exploratory analysis of the TRI-FR randomised trial",
-    "link": "https://doi.org/10.1136/heartjnl-2026-328062",
-    "doi": "10.1136/heartjnl-2026-328062",
-    "journal": "Heart (BMJ)",
-    "date": "Oct 08, 2026",
-    "date_ts": 1791417600.0,
-    "tags": [
-      "Structural"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Intravascular Lithotripsy in Left Main Stem Percutaneous Coronary Intervention",
-    "link": "https://onlinelibrary.wiley.com/doi/10.1002/ccd.70927?af=R",
-    "doi": "10.1002/ccd.70927",
-    "journal": "Catheter Cardiovasc Interv",
-    "date": "Oct 07, 2026",
-    "date_ts": 1791388573.0,
-    "tags": [
-      "PCI"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Phenotype\u2010Based Risk Stratification in Patients With New\u2010Onset Atrial Fibrillation Following Myocardial Infarction Using a Data\u2010Driven Approach",
-    "link": "https://onlinelibrary.wiley.com/doi/10.1002/ccd.70923?af=R",
-    "doi": "10.1002/ccd.70923",
-    "journal": "Catheter Cardiovasc Interv",
-    "date": "Oct 07, 2026",
-    "date_ts": 1791383501.0,
-    "tags": [
-      "ACS"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Correction to \u201cEffects of a 12\u2010Week Calisthenics Exercise Program on Physical Fitness in Adults With Obesity\u201d",
-    "link": "https://onlinelibrary.wiley.com/doi/10.1002/ccd.70939?af=R",
-    "doi": "10.1002/ccd.70939",
-    "journal": "Catheter Cardiovasc Interv",
-    "date": "Oct 07, 2026",
-    "date_ts": 1791382624.0,
     "tags": [
       "Other"
     ],
