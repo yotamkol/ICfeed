@@ -1,5 +1,127 @@
 [
   {
+    "title": "[Correspondence] The RATE trial: anticoagulation during ECMO \u2013 Authors' reply",
+    "link": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02289-0/fulltext?rss=yes",
+    "doi": "10.1016/S0140-6736(26)02289-0",
+    "journal": "Lancet",
+    "date": "Dec 11, 2026",
+    "date_ts": 1796998446.050493,
+    "tags": [
+      "Devices"
+    ],
+    "hot": false
+  },
+  {
+    "title": "[Correspondence] The RATE trial: anticoagulation during ECMO",
+    "link": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)01994-X/fulltext?rss=yes",
+    "doi": "10.1016/S0140-6736(26)01994-X",
+    "journal": "Lancet",
+    "date": "Dec 11, 2026",
+    "date_ts": 1796998446.050465,
+    "tags": [
+      "Devices"
+    ],
+    "hot": false
+  },
+  {
+    "title": "[Correspondence] The RATE trial: anticoagulation during ECMO",
+    "link": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)01993-8/fulltext?rss=yes",
+    "doi": "10.1016/S0140-6736(26)01993-8",
+    "journal": "Lancet",
+    "date": "Dec 11, 2026",
+    "date_ts": 1796998446.050419,
+    "tags": [
+      "Devices"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Dual Large-Vessel Intravascular Lithotripsy to Facilitate Transcatheter Pulmonary Valve Implantation in a Calcified Conduit",
+    "link": "https://www.sciencedirect.com/science/article/pii/S1936879826029201?dgcid=rss_sd_all",
+    "doi": null,
+    "journal": "JACC: Cardiovasc Interventions",
+    "date": "Dec 11, 2026",
+    "date_ts": 1796998445.031613,
+    "tags": [
+      "PCI"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Implementation Over Knowledge: Addressing Unwarranted Variation in Chronic Limb-Threatening Ischemia",
+    "link": "https://www.sciencedirect.com/science/article/pii/S1936879826031341?dgcid=rss_sd_all",
+    "doi": null,
+    "journal": "JACC: Cardiovasc Interventions",
+    "date": "Dec 11, 2026",
+    "date_ts": 1796998445.031586,
+    "tags": [
+      "Other"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Drug-Eluting Stents Vs Drug-Coated Balloons According to Lesion Length in Femoropopliteal Disease: K-VIS ELLA Registry",
+    "link": "https://www.sciencedirect.com/science/article/pii/S1936879826029250?dgcid=rss_sd_all",
+    "doi": null,
+    "journal": "JACC: Cardiovasc Interventions",
+    "date": "Dec 11, 2026",
+    "date_ts": 1796998445.031556,
+    "tags": [
+      "PCI"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Side-Branch Visualization on Intravascular Ultrasound Following PK Papyrus Polyurethane-Covered Stent Implantation in Bifurcation Lesions",
+    "link": "https://www.sciencedirect.com/science/article/pii/S1936879826029195?dgcid=rss_sd_all",
+    "doi": null,
+    "journal": "JACC: Cardiovasc Interventions",
+    "date": "Dec 11, 2026",
+    "date_ts": 1796998445.031526,
+    "tags": [
+      "PCI",
+      "Imaging"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Drug-Coated Balloons Superior to Drug-Eluting Stents in Real-World TASC II C and D Native Femoropopliteal Lesions?",
+    "link": "https://www.sciencedirect.com/science/article/pii/S1936879826031353?dgcid=rss_sd_all",
+    "doi": null,
+    "journal": "JACC: Cardiovasc Interventions",
+    "date": "Dec 11, 2026",
+    "date_ts": 1796998445.031361,
+    "tags": [
+      "PCI"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Left atrial appendage closure and oral anticoagulation in atrial fibrillation",
+    "link": "https://doi.org/10.1093/eurheartj/ehag925",
+    "doi": "10.1093/eurheartj/ehag925",
+    "journal": "European Heart Journal",
+    "date": "Dec 11, 2026",
+    "date_ts": 1796947200.0,
+    "tags": [
+      "Structural"
+    ],
+    "hot": false
+  },
+  {
+    "title": "A Prediction Model for Heart Failure After Acute Coronary Syndrome Based on Optical Coherence Tomography",
+    "link": "https://onlinelibrary.wiley.com/doi/10.1002/ccd.71084?af=R",
+    "doi": "10.1002/ccd.71084",
+    "journal": "Catheter Cardiovasc Interv",
+    "date": "Dec 10, 2026",
+    "date_ts": 1796907814.0,
+    "tags": [
+      "ACS",
+      "Imaging"
+    ],
+    "hot": false
+  },
+  {
     "title": "The Valve before the Stent \u2014 Sequencing Coronary Revascularization and TAVI",
     "link": "https://www.nejm.org/doi/full/10.1056/NEJMe2612574?af=R&rss=currentIssue",
     "doi": "10.1056/NEJMe2612574",
@@ -5956,127 +6078,6 @@
     "date_ts": 1791950934.320525,
     "tags": [
       "PCI"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Should Valve-to-Coronary Volume Incorporate Leaflet Burden?",
-    "link": "https://www.sciencedirect.com/science/article/pii/S1936879826023277?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "JACC: Cardiovasc Interventions",
-    "date": "Oct 14, 2026",
-    "date_ts": 1791950934.320485,
-    "tags": [
-      "Other"
-    ],
-    "hot": false
-  },
-  {
-    "title": "REPLY: Should Valve-to-Coronary Volume Incorporate Leaflet Burden?",
-    "link": "https://www.sciencedirect.com/science/article/pii/S1936879826023289?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "JACC: Cardiovasc Interventions",
-    "date": "Oct 14, 2026",
-    "date_ts": 1791950934.320456,
-    "tags": [
-      "Other"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Full Issue PDF",
-    "link": "https://www.sciencedirect.com/science/article/pii/S1936879826025252?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "JACC: Cardiovasc Interventions",
-    "date": "Oct 14, 2026",
-    "date_ts": 1791950934.320324,
-    "tags": [
-      "Other"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Direct oral anticoagulants vs dual antiplatelet therapy after left atrial appendage occlusion: a meta-analysis of trials",
-    "link": "https://doi.org/10.1093/eurheartj/ehag817",
-    "doi": "10.1093/eurheartj/ehag817",
-    "journal": "European Heart Journal",
-    "date": "Oct 13, 2026",
-    "date_ts": 1791849600.0,
-    "tags": [
-      "Structural",
-      "Pharmacology"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Building Zanzibar's first cardiac catheterization lab: closing the chain of survival",
-    "link": "https://doi.org/10.1093/eurheartj/ehag776",
-    "doi": "10.1093/eurheartj/ehag776",
-    "journal": "European Heart Journal",
-    "date": "Oct 13, 2026",
-    "date_ts": 1791849600.0,
-    "tags": [
-      "Other"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Cardiogenic shock networks: breaking the link between geography and survival?",
-    "link": "https://doi.org/10.1136/heartjnl-2026-329123",
-    "doi": "10.1136/heartjnl-2026-329123",
-    "journal": "Heart (BMJ)",
-    "date": "Oct 13, 2026",
-    "date_ts": 1791849600.0,
-    "tags": [
-      "Devices"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Transcatheter mitral valve replacement using transcatheter aortic valve implants in the mitral position: a UK multicentre experience",
-    "link": "https://doi.org/10.1136/heartjnl-2026-328176",
-    "doi": "10.1136/heartjnl-2026-328176",
-    "journal": "Heart (BMJ)",
-    "date": "Oct 13, 2026",
-    "date_ts": 1791849600.0,
-    "tags": [
-      "Structural"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Implementation and outcomes of a regional cardiogenic shock network in the UK",
-    "link": "https://doi.org/10.1136/heartjnl-2026-328637",
-    "doi": "10.1136/heartjnl-2026-328637",
-    "journal": "Heart (BMJ)",
-    "date": "Oct 13, 2026",
-    "date_ts": 1791849600.0,
-    "tags": [
-      "Devices"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Buddy, Can You Spare a Shockwave?",
-    "link": "https://onlinelibrary.wiley.com/doi/10.1002/ccd.70949?af=R",
-    "doi": "10.1002/ccd.70949",
-    "journal": "Catheter Cardiovasc Interv",
-    "date": "Oct 12, 2026",
-    "date_ts": 1791819595.0,
-    "tags": [
-      "Other"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Predictive Value of Intraoperative Transcranial Doppler Hemodynamic Monitoring for Cerebral Hyperperfusion Syndrome After Carotid Artery Stenting",
-    "link": "https://onlinelibrary.wiley.com/doi/10.1002/ccd.70865?af=R",
-    "doi": "10.1002/ccd.70865",
-    "journal": "Catheter Cardiovasc Interv",
-    "date": "Oct 12, 2026",
-    "date_ts": 1791780487.0,
-    "tags": [
-      "Other"
     ],
     "hot": false
   }
