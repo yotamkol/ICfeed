@@ -1,5 +1,17 @@
 [
   {
+    "title": "Correction to \u201cPercutaneous Coronary Stentectomy: Redefining Stent Failure Management in the Modern Era\u201d",
+    "link": "https://onlinelibrary.wiley.com/doi/10.1002/ccd.71087?af=R",
+    "doi": "10.1002/ccd.71087",
+    "journal": "Catheter Cardiovasc Interv",
+    "date": "Dec 14, 2026",
+    "date_ts": 1797221697.0,
+    "tags": [
+      "PCI"
+    ],
+    "hot": false
+  },
+  {
     "title": "[Correspondence] The RATE trial: anticoagulation during ECMO \u2013 Authors' reply",
     "link": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02289-0/fulltext?rss=yes",
     "doi": "10.1016/S0140-6736(26)02289-0",
@@ -6066,18 +6078,6 @@
     "tags": [
       "Structural",
       "Devices"
-    ],
-    "hot": false
-  },
-  {
-    "title": "An Unexpected Cause of Left Main Coronary Artery Occlusion: Embolization From a Mitral Papillary Fibroelastoma",
-    "link": "https://www.sciencedirect.com/science/article/pii/S1936879826023253?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "JACC: Cardiovasc Interventions",
-    "date": "Oct 14, 2026",
-    "date_ts": 1791950934.320525,
-    "tags": [
-      "PCI"
     ],
     "hot": false
   }
