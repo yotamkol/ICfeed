@@ -1,5 +1,138 @@
 [
   {
+    "title": "Contemporary Outcomes and Management of ST\u2010Segment Elevation Myocardial Infarction in Patients With Prior Coronary Artery Bypass Grafting",
+    "link": "https://onlinelibrary.wiley.com/doi/10.1002/ccd.71093?af=R",
+    "doi": "10.1002/ccd.71093",
+    "journal": "Catheter Cardiovasc Interv",
+    "date": "Dec 16, 2026",
+    "date_ts": 1797410002.0,
+    "tags": [
+      "ACS"
+    ],
+    "hot": false
+  },
+  {
+    "title": "A Case Report of Drug Coated Balloon Angioplasty in Septic Coronary Emboli as Bridge Therapy",
+    "link": "https://onlinelibrary.wiley.com/doi/10.1002/ccd.71096?af=R",
+    "doi": "10.1002/ccd.71096",
+    "journal": "Catheter Cardiovasc Interv",
+    "date": "Dec 16, 2026",
+    "date_ts": 1797407654.0,
+    "tags": [
+      "PCI"
+    ],
+    "hot": false
+  },
+  {
+    "title": "CHIP Risk After Coronary Lithotripsy",
+    "link": "https://onlinelibrary.wiley.com/doi/10.1002/ccd.71110?af=R",
+    "doi": "10.1002/ccd.71110",
+    "journal": "Catheter Cardiovasc Interv",
+    "date": "Dec 15, 2026",
+    "date_ts": 1797345735.0,
+    "tags": [
+      "PCI"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Measuring the Contribution of Coronary Laser in Complex PCI",
+    "link": "https://onlinelibrary.wiley.com/doi/10.1002/ccd.71111?af=R",
+    "doi": "10.1002/ccd.71111",
+    "journal": "Catheter Cardiovasc Interv",
+    "date": "Dec 15, 2026",
+    "date_ts": 1797345378.0,
+    "tags": [
+      "PCI"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Acute Left Main Coronary Artery Compression After Harmony Transcatheter Pulmonary Valve Implantation: Stiff\u2010Guidewire Reinsertion as a Temporary Bailout",
+    "link": "https://onlinelibrary.wiley.com/doi/10.1002/ccd.71103?af=R",
+    "doi": "10.1002/ccd.71103",
+    "journal": "Catheter Cardiovasc Interv",
+    "date": "Dec 15, 2026",
+    "date_ts": 1797345273.0,
+    "tags": [
+      "PCI"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Percutaneous Recanalization of Flush Ostial Coronary Chronic Total Occlusions After Arterial Switch Operation: Lessons From two Complementary Cases",
+    "link": "https://onlinelibrary.wiley.com/doi/10.1002/ccd.71075?af=R",
+    "doi": "10.1002/ccd.71075",
+    "journal": "Catheter Cardiovasc Interv",
+    "date": "Dec 15, 2026",
+    "date_ts": 1797345200.0,
+    "tags": [
+      "PCI"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Device Closure of a Traumatic Muscular Ventricular Septal Defect With a Membranous Occluder: A Case Report and Literature Review",
+    "link": "https://onlinelibrary.wiley.com/doi/10.1002/ccd.71094?af=R",
+    "doi": "10.1002/ccd.71094",
+    "journal": "Catheter Cardiovasc Interv",
+    "date": "Dec 15, 2026",
+    "date_ts": 1797345198.0,
+    "tags": [
+      "Other"
+    ],
+    "hot": false
+  },
+  {
+    "title": "IVUS\u2010Guided Dobutamine Challenge in Anomalous RCA PCI: Physiological and Procedural Considerations",
+    "link": "https://onlinelibrary.wiley.com/doi/10.1002/ccd.71114?af=R",
+    "doi": "10.1002/ccd.71114",
+    "journal": "Catheter Cardiovasc Interv",
+    "date": "Dec 15, 2026",
+    "date_ts": 1797344914.0,
+    "tags": [
+      "PCI",
+      "Imaging"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Subintimal Intravascular Lithotripsy\u2010Assisted Retrieval of an Entrapped Rotational Atherectomy Burr",
+    "link": "https://onlinelibrary.wiley.com/doi/10.1002/ccd.71097?af=R",
+    "doi": "10.1002/ccd.71097",
+    "journal": "Catheter Cardiovasc Interv",
+    "date": "Dec 15, 2026",
+    "date_ts": 1797344859.0,
+    "tags": [
+      "PCI"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Prognostic Significance of Early Recurrence Following Radiofrequency Catheter Ablation for Atrial Fibrillation",
+    "link": "https://onlinelibrary.wiley.com/doi/10.1002/ccd.71074?af=R",
+    "doi": "10.1002/ccd.71074",
+    "journal": "Catheter Cardiovasc Interv",
+    "date": "Dec 15, 2026",
+    "date_ts": 1797344817.0,
+    "tags": [
+      "Other"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Reperfusion and Stent Apposition in Traumatic Coronary Dissection",
+    "link": "https://onlinelibrary.wiley.com/doi/10.1002/ccd.71107?af=R",
+    "doi": "10.1002/ccd.71107",
+    "journal": "Catheter Cardiovasc Interv",
+    "date": "Dec 15, 2026",
+    "date_ts": 1797343113.0,
+    "tags": [
+      "Other"
+    ],
+    "hot": false
+  },
+  {
     "title": "Editorial Board",
     "link": "https://www.sciencedirect.com/science/article/pii/S1936879826031456?dgcid=rss_sd_all",
     "doi": null,
@@ -5939,140 +6072,6 @@
     "date_ts": 1792052401.0,
     "tags": [
       "Other"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Coming Full Circle in Transcatheter Mitral Valve Intervention in MAC: Lessons From the ENCIRCLE Registry",
-    "link": "https://www.sciencedirect.com/science/article/pii/S0735109726076400?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "JACC",
-    "date": "Oct 16, 2026",
-    "date_ts": 1792122422.80747,
-    "tags": [
-      "Structural"
-    ],
-    "hot": false
-  },
-  {
-    "title": "When Universal Is Not Uniform: Sex and the Definition of Myocardial Infarction",
-    "link": "https://www.sciencedirect.com/science/article/pii/S073510972607840X?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "JACC",
-    "date": "Oct 16, 2026",
-    "date_ts": 1792122422.807444,
-    "tags": [
-      "ACS"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Understanding the Cost of Microaxial Flow Pump Use in Patients With STEMI-Cardiogenic Shock",
-    "link": "https://www.sciencedirect.com/science/article/pii/S0735109726078435?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "JACC",
-    "date": "Oct 16, 2026",
-    "date_ts": 1792122422.807413,
-    "tags": [
-      "ACS",
-      "Devices"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Learning From NATURE: A Second Chance for Thrombectomy in STEMI",
-    "link": "https://www.sciencedirect.com/science/article/pii/S073510972607837X?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "JACC",
-    "date": "Oct 16, 2026",
-    "date_ts": 1792122422.807386,
-    "tags": [
-      "ACS"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Transseptal Transcatheter Mitral Valve Replacement for Mitral Annular Calcification: ENCIRCLE MAC Registry 1-Year Outcomes",
-    "link": "https://www.sciencedirect.com/science/article/pii/S0735109726074425?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "JACC",
-    "date": "Oct 16, 2026",
-    "date_ts": 1792122422.80725,
-    "tags": [
-      "Structural"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Obinutuzumab in Active Systemic Lupus Erythematosus",
-    "link": "https://www.nejm.org/doi/full/10.1056/NEJMc2610854?af=R&rss=currentIssue",
-    "doi": "10.1056/NEJMc2610854",
-    "journal": "NEJM",
-    "date": "Oct 16, 2026",
-    "date_ts": 1792122422.636479,
-    "tags": [
-      "ACS"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Intracoronary imaging to assess atherosclerosis and to guide percutaneous coronary intervention",
-    "link": "https://doi.org/10.1093/eurheartj/ehag824",
-    "doi": "10.1093/eurheartj/ehag824",
-    "journal": "European Heart Journal",
-    "date": "Oct 16, 2026",
-    "date_ts": 1792108800.0,
-    "tags": [
-      "PCI"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Pre\u2010Procedural Prediction of Left Ventricular Ejection Fraction Normalization After Transcatheter Aortic Valve Implantation",
-    "link": "https://onlinelibrary.wiley.com/doi/10.1002/ccd.70941?af=R",
-    "doi": "10.1002/ccd.70941",
-    "journal": "Catheter Cardiovasc Interv",
-    "date": "Oct 15, 2026",
-    "date_ts": 1792044225.0,
-    "tags": [
-      "Structural"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Short\u2010Term Complications of Transcatheter Aortic Valve Replacement: A Systematic Review and Meta\u2010Analysis (PROLONG\u2010TAVR)",
-    "link": "https://onlinelibrary.wiley.com/doi/10.1002/ccd.70944?af=R",
-    "doi": "10.1002/ccd.70944",
-    "journal": "Catheter Cardiovasc Interv",
-    "date": "Oct 15, 2026",
-    "date_ts": 1792040753.0,
-    "tags": [
-      "Structural"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Issue Information",
-    "link": "https://onlinelibrary.wiley.com/doi/10.1002/ccd.70938?af=R",
-    "doi": "10.1002/ccd.70938",
-    "journal": "Catheter Cardiovasc Interv",
-    "date": "Oct 14, 2026",
-    "date_ts": 1791992612.0,
-    "tags": [
-      "Other"
-    ],
-    "hot": false
-  },
-  {
-    "title": "The Impact of Dual Antiplatelet Therapy on Bleeding and Thrombotic Risks in Diabetic Patients Following Coronary Stent Implantation: A Prospective Study",
-    "link": "https://onlinelibrary.wiley.com/doi/10.1002/ccd.70940?af=R",
-    "doi": "10.1002/ccd.70940",
-    "journal": "Catheter Cardiovasc Interv",
-    "date": "Oct 14, 2026",
-    "date_ts": 1791965624.0,
-    "tags": [
-      "PCI",
-      "Pharmacology"
     ],
     "hot": false
   }
