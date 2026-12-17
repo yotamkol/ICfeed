@@ -1,5 +1,17 @@
 [
   {
+    "title": "Correction to: Fifth Universal Definition of Myocardial Infarction (2026): On behalf of the Joint European Society of Cardiology (ESC)/American College of Cardiology (ACC)/American Heart Association (AHA)/World Heart Federation (WHF) Task Force for the Universal Definition of Myocardial Infarction Endorsed by the European Association for Cardio-Thoracic Surgery (EACTS) and the Society of Thoracic Surgeons (STS) Affirmation of Value by the Society for Cardiovascular Angiography and Interventions (SCAI)",
+    "link": "https://doi.org/10.1093/eurheartj/ehag1031",
+    "doi": "10.1093/eurheartj/ehag1031",
+    "journal": "European Heart Journal",
+    "date": "Dec 16, 2026",
+    "date_ts": 1797379200.0,
+    "tags": [
+      "ACS"
+    ],
+    "hot": false
+  },
+  {
     "title": "Contemporary Outcomes and Management of ST\u2010Segment Elevation Myocardial Infarction in Patients With Prior Coronary Artery Bypass Grafting",
     "link": "https://onlinelibrary.wiley.com/doi/10.1002/ccd.71093?af=R",
     "doi": "10.1002/ccd.71093",
@@ -6058,18 +6070,6 @@
     "journal": "Catheter Cardiovasc Interv",
     "date": "Oct 15, 2026",
     "date_ts": 1792052403.0,
-    "tags": [
-      "Other"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Mitral Transcatheter Edge\u2010to\u2010Edge Repair at Centers With and Without On\u2010Site Cardiac Surgery: A Comparative Registry With a Shared Interventional Team",
-    "link": "https://onlinelibrary.wiley.com/doi/10.1002/ccd.70874?af=R",
-    "doi": "10.1002/ccd.70874",
-    "journal": "Catheter Cardiovasc Interv",
-    "date": "Oct 15, 2026",
-    "date_ts": 1792052401.0,
     "tags": [
       "Other"
     ],
