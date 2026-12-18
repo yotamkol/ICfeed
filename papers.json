@@ -1,5 +1,66 @@
 [
   {
+    "title": "Riding the Rail: Arterio\u2010Arterial Wire Loop Technique for Bail\u2010Out Closure of Acute Severe Paravalvular Leak During TAVR",
+    "link": "https://onlinelibrary.wiley.com/doi/10.1002/ccd.71126?af=R",
+    "doi": "10.1002/ccd.71126",
+    "journal": "Catheter Cardiovasc Interv",
+    "date": "Dec 17, 2026",
+    "date_ts": 1797490810.0,
+    "tags": [
+      "Structural"
+    ],
+    "hot": false
+  },
+  {
+    "title": "The PCI\u2010CONTRAST Score: A Pre\u2010Procedural Model Predicting a Contrast Load Above the Nephrotoxic Threshold in Percutaneous Coronary Intervention",
+    "link": "https://onlinelibrary.wiley.com/doi/10.1002/ccd.71009?af=R",
+    "doi": "10.1002/ccd.71009",
+    "journal": "Catheter Cardiovasc Interv",
+    "date": "Dec 17, 2026",
+    "date_ts": 1797490183.0,
+    "tags": [
+      "PCI"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Percutaneous Retrieval of Migrated or Embolized Watchman FLX Pro Devices: A Case Series",
+    "link": "https://onlinelibrary.wiley.com/doi/10.1002/ccd.71104?af=R",
+    "doi": "10.1002/ccd.71104",
+    "journal": "Catheter Cardiovasc Interv",
+    "date": "Dec 17, 2026",
+    "date_ts": 1797489165.0,
+    "tags": [
+      "Structural"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Nine\u2010Division Variation in Outcomes, Procedural Utilization, and Hospital Charges in ST\u2010Elevation Myocardial Infarction Complicated by Cardiogenic Shock: A 2022 National Inpatient Sample Analysis",
+    "link": "https://onlinelibrary.wiley.com/doi/10.1002/ccd.71092?af=R",
+    "doi": "10.1002/ccd.71092",
+    "journal": "Catheter Cardiovasc Interv",
+    "date": "Dec 16, 2026",
+    "date_ts": 1797422905.0,
+    "tags": [
+      "ACS",
+      "Devices"
+    ],
+    "hot": false
+  },
+  {
+    "title": "When Surgery is Not an Option: Hybrid Drug\u2010Eluting Stent and Drug\u2010Coated Balloon Revascularization in Complex Multivessel Coronary Disease",
+    "link": "https://onlinelibrary.wiley.com/doi/10.1002/ccd.71113?af=R",
+    "doi": "10.1002/ccd.71113",
+    "journal": "Catheter Cardiovasc Interv",
+    "date": "Dec 16, 2026",
+    "date_ts": 1797422767.0,
+    "tags": [
+      "PCI"
+    ],
+    "hot": false
+  },
+  {
     "title": "Correction to: Fifth Universal Definition of Myocardial Infarction (2026): On behalf of the Joint European Society of Cardiology (ESC)/American College of Cardiology (ACC)/American Heart Association (AHA)/World Heart Federation (WHF) Task Force for the Universal Definition of Myocardial Infarction Endorsed by the European Association for Cardio-Thoracic Surgery (EACTS) and the Society of Thoracic Surgeons (STS) Affirmation of Value by the Society for Cardiovascular Angiography and Interventions (SCAI)",
     "link": "https://doi.org/10.1093/eurheartj/ehag1031",
     "doi": "10.1093/eurheartj/ehag1031",
@@ -6010,66 +6071,6 @@
     "journal": "EuroIntervention",
     "date": "Oct 01, 2026",
     "date_ts": 1790812800.0,
-    "tags": [
-      "Other"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Life expectancy after aortic valve replacement: a nationwide analysis",
-    "link": "https://doi.org/10.4244/eij-d-26-00334",
-    "doi": "10.4244/eij-d-26-00334",
-    "journal": "EuroIntervention",
-    "date": "Oct 01, 2026",
-    "date_ts": 1790812800.0,
-    "tags": [
-      "Other"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Coronary revascularisation in patients undergoing transcatheter aortic valve implantation: from anatomy to physiology guidance?",
-    "link": "https://doi.org/10.4244/eij-d-26-01199",
-    "doi": "10.4244/eij-d-26-01199",
-    "journal": "EuroIntervention",
-    "date": "Oct 01, 2026",
-    "date_ts": 1790812800.0,
-    "tags": [
-      "Structural"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Real\u2010World Invasive Evaluation of Myocardial Bridging: A Multicenter Italian Survey of Interventional Cardiologists' Practices",
-    "link": "https://onlinelibrary.wiley.com/doi/10.1002/ccd.70943?af=R",
-    "doi": "10.1002/ccd.70943",
-    "journal": "Catheter Cardiovasc Interv",
-    "date": "Oct 16, 2026",
-    "date_ts": 1792127262.0,
-    "tags": [
-      "Other"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Impaired Flow and Physiology in Coronaries With Anomalous Origin From the Opposite Sinus of Valsalva",
-    "link": "https://onlinelibrary.wiley.com/doi/10.1002/ccd.70891?af=R",
-    "doi": "10.1002/ccd.70891",
-    "journal": "Catheter Cardiovasc Interv",
-    "date": "Oct 15, 2026",
-    "date_ts": 1792052450.0,
-    "tags": [
-      "Other"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Percutaneous Renal Denervation for Resistant Hypertension in a High\u2010Risk Real\u2010World Population: Preliminary Results From a Prospective Single\u2010Center Experience",
-    "link": "https://onlinelibrary.wiley.com/doi/10.1002/ccd.70920?af=R",
-    "doi": "10.1002/ccd.70920",
-    "journal": "Catheter Cardiovasc Interv",
-    "date": "Oct 15, 2026",
-    "date_ts": 1792052403.0,
     "tags": [
       "Other"
     ],
