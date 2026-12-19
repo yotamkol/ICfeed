@@ -1,5 +1,174 @@
 [
   {
+    "title": "Pharmacologic Management of Myocardial Infarction: 2026 ACC Scientific Statement: A Report of the American College of Cardiology",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0735109726106135?dgcid=rss_sd_all",
+    "doi": null,
+    "journal": "JACC",
+    "date": "Dec 19, 2026",
+    "date_ts": 1797654526.095792,
+    "tags": [
+      "ACS"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Femoral Access for ST\u2010Segment Elevation Myocardial Infarction in Default Radial Centers: Insights From a Korean Nationwide Registry",
+    "link": "https://onlinelibrary.wiley.com/doi/10.1002/ccd.71083?af=R",
+    "doi": "10.1002/ccd.71083",
+    "journal": "Catheter Cardiovasc Interv",
+    "date": "Dec 18, 2026",
+    "date_ts": 1797579126.0,
+    "tags": [
+      "ACS"
+    ],
+    "hot": false
+  },
+  {
+    "title": "ECG\u2010Gated Coronary Intravascular Lithotripsy: From Surveillance to Prevention",
+    "link": "https://onlinelibrary.wiley.com/doi/10.1002/ccd.71134?af=R",
+    "doi": "10.1002/ccd.71134",
+    "journal": "Catheter Cardiovasc Interv",
+    "date": "Dec 18, 2026",
+    "date_ts": 1797578517.0,
+    "tags": [
+      "PCI"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Isolated Surgical Aortic Valve Replacement for Aortic Regurgitation in Asymptomatic Patients With Preserved Ejection Fraction",
+    "link": "https://onlinelibrary.wiley.com/doi/10.1002/ccd.71133?af=R",
+    "doi": "10.1002/ccd.71133",
+    "journal": "Catheter Cardiovasc Interv",
+    "date": "Dec 18, 2026",
+    "date_ts": 1797576900.0,
+    "tags": [
+      "Other"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Healing Without a Trace: Emerging Bioresorbable Coronary Scaffold Technologies for Foreign\u2010Material\u2010Free Cardiovascular Intervention",
+    "link": "https://onlinelibrary.wiley.com/doi/10.1002/ccd.71127?af=R",
+    "doi": "10.1002/ccd.71127",
+    "journal": "Catheter Cardiovasc Interv",
+    "date": "Dec 18, 2026",
+    "date_ts": 1797574319.0,
+    "tags": [
+      "PCI"
+    ],
+    "hot": false
+  },
+  {
+    "title": "3DStent Rotational Angiography: Correlation and Agreement With IVUS for Assessment of Post\u2010PCI Stent Area",
+    "link": "https://onlinelibrary.wiley.com/doi/10.1002/ccd.71080?af=R",
+    "doi": "10.1002/ccd.71080",
+    "journal": "Catheter Cardiovasc Interv",
+    "date": "Dec 18, 2026",
+    "date_ts": 1797573477.0,
+    "tags": [
+      "PCI",
+      "Imaging"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Long\u2010Term Outcomes of a Drug\u2010Coated Balloon Only Strategy for Large De Novo Coronary Arteries",
+    "link": "https://onlinelibrary.wiley.com/doi/10.1002/ccd.71091?af=R",
+    "doi": "10.1002/ccd.71091",
+    "journal": "Catheter Cardiovasc Interv",
+    "date": "Dec 18, 2026",
+    "date_ts": 1797573419.0,
+    "tags": [
+      "Other"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Defying Old Age: progress and uncertainties in myocardial infarction care",
+    "link": "https://doi.org/10.1136/heartjnl-2026-329392",
+    "doi": "10.1136/heartjnl-2026-329392",
+    "journal": "Heart (BMJ)",
+    "date": "Dec 18, 2026",
+    "date_ts": 1797552000.0,
+    "tags": [
+      "ACS"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Marked Increase in Guidewire Reverberation: A Novel Intravascular Ultrasound Sign of Target Lumen Entry During the Tip\u2010Detection Method",
+    "link": "https://onlinelibrary.wiley.com/doi/10.1002/ccd.71116?af=R",
+    "doi": "10.1002/ccd.71116",
+    "journal": "Catheter Cardiovasc Interv",
+    "date": "Dec 17, 2026",
+    "date_ts": 1797523566.0,
+    "tags": [
+      "Imaging"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Beyond Venoplasty: Collateral Wire Loop, Venous Stenting and Inchworm Telescoping for LV Lead Delivery",
+    "link": "https://onlinelibrary.wiley.com/doi/10.1002/ccd.71117?af=R",
+    "doi": "10.1002/ccd.71117",
+    "journal": "Catheter Cardiovasc Interv",
+    "date": "Dec 17, 2026",
+    "date_ts": 1797519996.0,
+    "tags": [
+      "Other"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Myocardial Rupture After Tenecteplase: A Case of Ventricular Septal Rupture Complicating Non\u2010Occlusive Inferior STEMI",
+    "link": "https://onlinelibrary.wiley.com/doi/10.1002/ccd.71115?af=R",
+    "doi": "10.1002/ccd.71115",
+    "journal": "Catheter Cardiovasc Interv",
+    "date": "Dec 17, 2026",
+    "date_ts": 1797519938.0,
+    "tags": [
+      "ACS"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Accuracy of an Angiography\u2010Derived Fractional Flow Reserve System for the Analysis of Complex Coronary Lesions",
+    "link": "https://onlinelibrary.wiley.com/doi/10.1002/ccd.71100?af=R",
+    "doi": "10.1002/ccd.71100",
+    "journal": "Catheter Cardiovasc Interv",
+    "date": "Dec 17, 2026",
+    "date_ts": 1797519517.0,
+    "tags": [
+      "Imaging"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Cardiovascular Outcomes Based Upon Ejection Systolic Time in Patients With Non\u2010ST Elevation Myocardial Infarction (ARISE\u2010NSTEMI) Study",
+    "link": "https://onlinelibrary.wiley.com/doi/10.1002/ccd.71078?af=R",
+    "doi": "10.1002/ccd.71078",
+    "journal": "Catheter Cardiovasc Interv",
+    "date": "Dec 17, 2026",
+    "date_ts": 1797517950.0,
+    "tags": [
+      "ACS"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Prognostic Nutritional Index and Long\u2010Term Mortality Risk in Critically Ill Patients With Ischemic Stroke and Atrial Fibrillation: A Retrospective Cohort Study Using the MIMIC\u2010IV Database",
+    "link": "https://onlinelibrary.wiley.com/doi/10.1002/ccd.71098?af=R",
+    "doi": "10.1002/ccd.71098",
+    "journal": "Catheter Cardiovasc Interv",
+    "date": "Dec 17, 2026",
+    "date_ts": 1797517898.0,
+    "tags": [
+      "Other"
+    ],
+    "hot": false
+  },
+  {
     "title": "Riding the Rail: Arterio\u2010Arterial Wire Loop Technique for Bail\u2010Out Closure of Acute Severe Paravalvular Leak During TAVR",
     "link": "https://onlinelibrary.wiley.com/doi/10.1002/ccd.71126?af=R",
     "doi": "10.1002/ccd.71126",
@@ -5902,175 +6071,6 @@
     "journal": "Catheter Cardiovasc Interv",
     "date": "Oct 21, 2026",
     "date_ts": 1792561179.0,
-    "tags": [
-      "Other"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Application of Four Frailty Assessment Tools in Elderly Patients With Coronary Heart Disease PCI and Its Relationship With Quality of Life",
-    "link": "https://onlinelibrary.wiley.com/doi/10.1002/ccd.70936?af=R",
-    "doi": "10.1002/ccd.70936",
-    "journal": "Catheter Cardiovasc Interv",
-    "date": "Oct 21, 2026",
-    "date_ts": 1792561001.0,
-    "tags": [
-      "PCI"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Correction: Fifth Universal Definition of Myocardial Infarction (2026): On behalf of the Joint European Society of Cardiology (ESC)/American College of Cardiology (ACC)/American Heart Association (AHA)/World Heart Federation (WHF) Task Force for the Universal Definition of Myocardial InfarctionEndorsed by the European Association for Cardio-Thoracic Surgery (EACTS) and the Society of Thoracic Surgeons (STS)Affirmation of Value by the Society for Cardiovascular Angiography and Interventions (SCAI)",
-    "link": "https://doi.org/10.1093/eurheartj/ehag811",
-    "doi": "10.1093/eurheartj/ehag811",
-    "journal": "European Heart Journal",
-    "date": "Oct 21, 2026",
-    "date_ts": 1792540800.0,
-    "tags": [
-      "ACS"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Impact of inflammation in patients with controlled standard modifiable risk factors (SMuRFs) undergoing percutaneous coronary intervention",
-    "link": "https://doi.org/10.1136/heartjnl-2026-328418",
-    "doi": "10.1136/heartjnl-2026-328418",
-    "journal": "Heart (BMJ)",
-    "date": "Oct 21, 2026",
-    "date_ts": 1792540800.0,
-    "tags": [
-      "PCI"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Operator-level variation in the extensiveness of percutaneous coronary intervention for acute coronary syndrome",
-    "link": "https://doi.org/10.1136/heartjnl-2026-328239",
-    "doi": "10.1136/heartjnl-2026-328239",
-    "journal": "Heart (BMJ)",
-    "date": "Oct 20, 2026",
-    "date_ts": 1792454400.0,
-    "tags": [
-      "ACS",
-      "PCI"
-    ],
-    "hot": false
-  },
-  {
-    "title": "The Future in the Room: TAVR, Surgery, and the Tyranny of the Now",
-    "link": "https://doi.org/10.1161/circulationaha.126.080256",
-    "doi": "10.1161/circulationaha.126.080256",
-    "journal": "Circulation",
-    "date": "Oct 20, 2026",
-    "date_ts": 1792454400.0,
-    "tags": [
-      "Structural"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Anatomy\u2010Driven Transcatheter Edge\u2010to\u2010Edge Repair of the Systemic Atrioventricular Valve in Complex Transposition Anatomy",
-    "link": "https://onlinelibrary.wiley.com/doi/10.1002/ccd.70953?af=R",
-    "doi": "10.1002/ccd.70953",
-    "journal": "Catheter Cardiovasc Interv",
-    "date": "Oct 19, 2026",
-    "date_ts": 1792392437.0,
-    "tags": [
-      "ACS"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Trans\u2010Patch Retrograde Re\u2010Entry During Hybrid Revascularization of an External Iliac Artery Chronic Total Occlusion: A Technical Note and Review of Re\u2010Entry Strategies",
-    "link": "https://onlinelibrary.wiley.com/doi/10.1002/ccd.70937?af=R",
-    "doi": "10.1002/ccd.70937",
-    "journal": "Catheter Cardiovasc Interv",
-    "date": "Oct 19, 2026",
-    "date_ts": 1792388334.0,
-    "tags": [
-      "PCI"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Additive Value of Acetylcholine Testing in ANOCA: A US\u2010Based Multicenter FlowLab Study",
-    "link": "https://onlinelibrary.wiley.com/doi/10.1002/ccd.70947?af=R",
-    "doi": "10.1002/ccd.70947",
-    "journal": "Catheter Cardiovasc Interv",
-    "date": "Oct 19, 2026",
-    "date_ts": 1792388211.0,
-    "tags": [
-      "Other"
-    ],
-    "hot": false
-  },
-  {
-    "title": "ICare-FASTER (Improving Care by Faster Risk Stratification Through Use of High-Sensitivity Point-of-Care Troponin in Patients Presenting With Possible Acute Coronary Syndrome in the Emergency Department): A Stepped-Wedge Cluster-Randomized Trial",
-    "link": "https://doi.org/10.1161/circulationaha.126.080866",
-    "doi": "10.1161/circulationaha.126.080866",
-    "journal": "Circulation",
-    "date": "Oct 19, 2026",
-    "date_ts": 1792368000.0,
-    "tags": [
-      "ACS"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Prolonged inflation instead of a double tap: pursuing the optimal deployment strategy for the SAPIEN 3 Ultra RESILIA",
-    "link": "https://doi.org/10.4244/eij-d-26-01011",
-    "doi": "10.4244/eij-d-26-01011",
-    "journal": "EuroIntervention",
-    "date": "Oct 01, 2026",
-    "date_ts": 1790812800.0,
-    "tags": [
-      "Other"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Reproducible haemodynamics, unresolved indication: where does thrombectomy for acute pulmonary embolism stand?",
-    "link": "https://doi.org/10.4244/eij-d-26-01104",
-    "doi": "10.4244/eij-d-26-01104",
-    "journal": "EuroIntervention",
-    "date": "Oct 01, 2026",
-    "date_ts": 1790812800.0,
-    "tags": [
-      "Other"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Safety and effectiveness of the Vertex Pulmonary Embolectomy System in acute intermediate-risk pulmonary embolism: the SPIRARE II pivotal trial",
-    "link": "https://doi.org/10.4244/eij-d-26-00454",
-    "doi": "10.4244/eij-d-26-00454",
-    "journal": "EuroIntervention",
-    "date": "Oct 01, 2026",
-    "date_ts": 1790812800.0,
-    "tags": [
-      "Other"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Coronary artery disease management in patients with severe aortic stenosis undergoing transcatheter aortic valve implantation: a systematic review and meta-analysis of randomised controlled trials",
-    "link": "https://doi.org/10.4244/eij-d-26-00602",
-    "doi": "10.4244/eij-d-26-00602",
-    "journal": "EuroIntervention",
-    "date": "Oct 01, 2026",
-    "date_ts": 1790812800.0,
-    "tags": [
-      "Structural"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Early outcomes of transcatheter vacuum-assisted mass extraction in the left heart and the aortic arch",
-    "link": "https://doi.org/10.4244/eij-d-26-00347",
-    "doi": "10.4244/eij-d-26-00347",
-    "journal": "EuroIntervention",
-    "date": "Oct 01, 2026",
-    "date_ts": 1790812800.0,
     "tags": [
       "Other"
     ],
