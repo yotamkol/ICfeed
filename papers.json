@@ -1,5 +1,53 @@
 [
   {
+    "title": "Transcatheter Prosthesis Sizing and Positioning Algorithm Utilizing Annular and Minimum Leaflet Aperture Diameters for Treatment of Severe Bicuspid Aortic Stenosis: The MLAD Study",
+    "link": "https://onlinelibrary.wiley.com/doi/10.1002/ccd.71123?af=R",
+    "doi": "10.1002/ccd.71123",
+    "journal": "Catheter Cardiovasc Interv",
+    "date": "Dec 18, 2026",
+    "date_ts": 1797622896.0,
+    "tags": [
+      "Structural"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Risk of Renal Failure After Cardiac Computed Angiography for TAVR in a Contemporary Cohort",
+    "link": "https://onlinelibrary.wiley.com/doi/10.1002/ccd.71095?af=R",
+    "doi": "10.1002/ccd.71095",
+    "journal": "Catheter Cardiovasc Interv",
+    "date": "Dec 18, 2026",
+    "date_ts": 1797622633.0,
+    "tags": [
+      "Structural"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Quantification of Vessel Preparation Effects in Highly Stenosed Porcine Peripheral Arteries Using Intravascular Imaging",
+    "link": "https://onlinelibrary.wiley.com/doi/10.1002/ccd.71142?af=R",
+    "doi": "10.1002/ccd.71142",
+    "journal": "Catheter Cardiovasc Interv",
+    "date": "Dec 18, 2026",
+    "date_ts": 1797622305.0,
+    "tags": [
+      "Other"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Percutaneous Closure of Postinfarction Ventricular Septal Rupture: A Single\u2010Site Retrospective Cohort Study From Russia",
+    "link": "https://onlinelibrary.wiley.com/doi/10.1002/ccd.71081?af=R",
+    "doi": "10.1002/ccd.71081",
+    "journal": "Catheter Cardiovasc Interv",
+    "date": "Dec 18, 2026",
+    "date_ts": 1797588605.0,
+    "tags": [
+      "Other"
+    ],
+    "hot": false
+  },
+  {
     "title": "Pharmacologic Management of Myocardial Infarction: 2026 ACC Scientific Statement: A Report of the American College of Cardiology",
     "link": "https://www.sciencedirect.com/science/article/pii/S0735109726106135?dgcid=rss_sd_all",
     "doi": null,
@@ -6023,56 +6071,6 @@
     "date_ts": 1792713600.0,
     "tags": [
       "Structural"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Role for Factor XIa Inhibitors after an Acute Coronary Syndrome Event",
-    "link": "https://www.nejm.org/doi/full/10.1056/NEJMe2612343?af=R&rss=currentIssue",
-    "doi": "10.1056/NEJMe2612343",
-    "journal": "NEJM",
-    "date": "Oct 23, 2026",
-    "date_ts": 1792727887.7896,
-    "tags": [
-      "ACS"
-    ],
-    "hot": false
-  },
-  {
-    "title": "IVUS-Guided PCI in Left Main Coronary Disease",
-    "link": "https://www.nejm.org/doi/full/10.1056/NEJMc2609433?af=R&rss=currentIssue",
-    "doi": "10.1056/NEJMc2609433",
-    "journal": "NEJM",
-    "date": "Oct 23, 2026",
-    "date_ts": 1792727887.789483,
-    "tags": [
-      "PCI",
-      "Imaging"
-    ],
-    "hot": false
-  },
-  {
-    "title": "One\u2010Year Clinical Outcomes of Paclitaxel\u2010Coated Balloon Angioplasty in Patients With and Without Acute Coronary Syndrome: The ALLIANCE Registry",
-    "link": "https://onlinelibrary.wiley.com/doi/10.1002/ccd.70952?af=R",
-    "doi": "10.1002/ccd.70952",
-    "journal": "Catheter Cardiovasc Interv",
-    "date": "Oct 22, 2026",
-    "date_ts": 1792653084.0,
-    "tags": [
-      "ACS",
-      "PCI"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Catheter\u2010Directed Interventional Devices for Pulmonary Embolism: A Maude Database Analysis of Adverse Events",
-    "link": "https://onlinelibrary.wiley.com/doi/10.1002/ccd.70948?af=R",
-    "doi": "10.1002/ccd.70948",
-    "journal": "Catheter Cardiovasc Interv",
-    "date": "Oct 21, 2026",
-    "date_ts": 1792561179.0,
-    "tags": [
-      "Other"
     ],
     "hot": false
   }
