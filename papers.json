@@ -1,5 +1,89 @@
 [
   {
+    "title": "Current indications for pericardiocentesis: physiology, aetiology and purpose",
+    "link": "https://doi.org/10.4244/eij-d-26-01065",
+    "doi": "10.4244/eij-d-26-01065",
+    "journal": "EuroIntervention",
+    "date": "Dec 01, 2026",
+    "date_ts": 1796083200.0,
+    "tags": [
+      "Other"
+    ],
+    "hot": false
+  },
+  {
+    "title": "A randomised non-inferiority trial comparing a sirolimus-eluting resorbable magnesium scaffold with an everolimus-eluting stent in native coronary lesions: rationale and design of the BIOMAG-II trial",
+    "link": "https://doi.org/10.4244/eij-d-26-00824",
+    "doi": "10.4244/eij-d-26-00824",
+    "journal": "EuroIntervention",
+    "date": "Dec 01, 2026",
+    "date_ts": 1796083200.0,
+    "tags": [
+      "Other"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Trial evidence and real-world complexities in left atrial appendage closure",
+    "link": "https://doi.org/10.4244/eij-d-26-01260",
+    "doi": "10.4244/eij-d-26-01260",
+    "journal": "EuroIntervention",
+    "date": "Dec 01, 2026",
+    "date_ts": 1796083200.0,
+    "tags": [
+      "Structural"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Outcomes of predilatation on cerebral ischaemic lesions during carotid artery stenting",
+    "link": "https://doi.org/10.4244/eij-d-26-00613",
+    "doi": "10.4244/eij-d-26-00613",
+    "journal": "EuroIntervention",
+    "date": "Dec 01, 2026",
+    "date_ts": 1796083200.0,
+    "tags": [
+      "Other"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Cocoon versus Amplatzer device for percutaneous patent foramen ovale closure: rationale and design of the SAFE-PFO trial",
+    "link": "https://doi.org/10.4244/eij-d-26-00670",
+    "doi": "10.4244/eij-d-26-00670",
+    "journal": "EuroIntervention",
+    "date": "Dec 01, 2026",
+    "date_ts": 1796083200.0,
+    "tags": [
+      "Structural"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Risk-refined patient selection for left atrial appendage closure",
+    "link": "https://doi.org/10.4244/eij-d-26-00807",
+    "doi": "10.4244/eij-d-26-00807",
+    "journal": "EuroIntervention",
+    "date": "Dec 01, 2026",
+    "date_ts": 1796083200.0,
+    "tags": [
+      "Structural"
+    ],
+    "hot": false
+  },
+  {
+    "title": "One-year outcomes of the DragonFly-T System for transcatheter tricuspid valve repair",
+    "link": "https://doi.org/10.4244/eij-d-26-00786",
+    "doi": "10.4244/eij-d-26-00786",
+    "journal": "EuroIntervention",
+    "date": "Dec 01, 2026",
+    "date_ts": 1796083200.0,
+    "tags": [
+      "Structural"
+    ],
+    "hot": false
+  },
+  {
     "title": "Transcatheter Prosthesis Sizing and Positioning Algorithm Utilizing Annular and Minimum Leaflet Aperture Diameters for Treatment of Severe Bicuspid Aortic Stenosis: The MLAD Study",
     "link": "https://onlinelibrary.wiley.com/doi/10.1002/ccd.71123?af=R",
     "doi": "10.1002/ccd.71123",
@@ -5986,91 +6070,6 @@
     "tags": [
       "ACS",
       "PCI"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Immediate Complete Revascularization During Index Admission in Older Patients With ST-Segment Elevation Myocardial Infarction",
-    "link": "https://www.sciencedirect.com/science/article/pii/S193687982602426X?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "JACC: Cardiovasc Interventions",
-    "date": "Oct 25, 2026",
-    "date_ts": 1792900277.017454,
-    "tags": [
-      "ACS",
-      "PCI"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Intact En Bloc Percutaneous Extraction of a Chronically Implanted Aorto-Ostial Right Coronary Artery Stent",
-    "link": "https://www.sciencedirect.com/science/article/pii/S1936879826022958?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "JACC: Cardiovasc Interventions",
-    "date": "Oct 24, 2026",
-    "date_ts": 1792813942.926549,
-    "tags": [
-      "Other"
-    ],
-    "hot": false
-  },
-  {
-    "title": "One-Lung Ventilation to Facilitate Transcatheter Tricuspid Edge-to-Edge Repair Under Transesophageal Echocardiographic Imaging",
-    "link": "https://www.sciencedirect.com/science/article/pii/S1936879826021795?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "JACC: Cardiovasc Interventions",
-    "date": "Oct 24, 2026",
-    "date_ts": 1792813942.926513,
-    "tags": [
-      "Structural"
-    ],
-    "hot": false
-  },
-  {
-    "title": "First Experience of a New Transfemoral Transcatheter Mitral Valve Replacement System",
-    "link": "https://www.sciencedirect.com/science/article/pii/S1936879826024246?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "JACC: Cardiovasc Interventions",
-    "date": "Oct 24, 2026",
-    "date_ts": 1792813942.926474,
-    "tags": [
-      "Structural"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Prehabilitation of Patients With Severe Tricuspid Regurgitation Before Transcatheter Edge-to-Edge Repair",
-    "link": "https://www.sciencedirect.com/science/article/pii/S1936879826019643?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "JACC: Cardiovasc Interventions",
-    "date": "Oct 24, 2026",
-    "date_ts": 1792813942.92643,
-    "tags": [
-      "Structural"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Feasibility and Restenosis Predictors of Optical Frequency Domain Imaging-Guided Drug-Coated Balloon Treatment for Femoropopliteal Lesions",
-    "link": "https://www.sciencedirect.com/science/article/pii/S1936879826024040?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "JACC: Cardiovasc Interventions",
-    "date": "Oct 24, 2026",
-    "date_ts": 1792813942.926251,
-    "tags": [
-      "Other"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Infective endocarditis after transcatheter aortic valve replacement in patients receiving dialysis: risks, outcomes and management",
-    "link": "https://doi.org/10.1136/heartjnl-2026-328856",
-    "doi": "10.1136/heartjnl-2026-328856",
-    "journal": "Heart (BMJ)",
-    "date": "Oct 23, 2026",
-    "date_ts": 1792713600.0,
-    "tags": [
-      "Structural"
     ],
     "hot": false
   }
