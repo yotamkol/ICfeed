@@ -1,5 +1,149 @@
 [
   {
+    "title": "What Are the Clinical Outcomes, Incidence of Conversion to General Anaesthesia, and Reasons for Conversion Among Patients Undergoing Nurse\u2010Led Sedation and Analgesia for Transcatheter Aortic Valve Implantation: A Systematic Review",
+    "link": "https://onlinelibrary.wiley.com/doi/10.1002/ccd.71128?af=R",
+    "doi": "10.1002/ccd.71128",
+    "journal": "Catheter Cardiovasc Interv",
+    "date": "Dec 21, 2026",
+    "date_ts": 1797828485.0,
+    "tags": [
+      "Structural"
+    ],
+    "hot": false
+  },
+  {
+    "title": "A State\u2010of\u2010the\u2010Art Review of Frames, Leaflets, Sealing, Biointerfaces, and Regenerative Platforms",
+    "link": "https://onlinelibrary.wiley.com/doi/10.1002/ccd.71139?af=R",
+    "doi": "10.1002/ccd.71139",
+    "journal": "Catheter Cardiovasc Interv",
+    "date": "Dec 21, 2026",
+    "date_ts": 1797828278.0,
+    "tags": [
+      "Other"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Intravascular Lithotripsy for Calcified Coronary Disease: A Narrative Review of Current Evidence and Practical Treatment Algorithms",
+    "link": "https://onlinelibrary.wiley.com/doi/10.1002/ccd.71082?af=R",
+    "doi": "10.1002/ccd.71082",
+    "journal": "Catheter Cardiovasc Interv",
+    "date": "Dec 21, 2026",
+    "date_ts": 1797828275.0,
+    "tags": [
+      "PCI"
+    ],
+    "hot": false
+  },
+  {
+    "title": "A Bidirectional Trans\u2010Ankle and Transradial Approach (TARA) for Groin\u2010Free Endovascular Treatment of Femoropopliteal Chronic Total Occlusion: A Case Report",
+    "link": "https://onlinelibrary.wiley.com/doi/10.1002/ccd.71121?af=R",
+    "doi": "10.1002/ccd.71121",
+    "journal": "Catheter Cardiovasc Interv",
+    "date": "Dec 21, 2026",
+    "date_ts": 1797828215.0,
+    "tags": [
+      "PCI"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Ventricular Activation Time Improves a Preprocedural Electrocardiographic Risk Score for Permanent Pacemaker Implantation After TAVI",
+    "link": "https://onlinelibrary.wiley.com/doi/10.1002/ccd.71119?af=R",
+    "doi": "10.1002/ccd.71119",
+    "journal": "Catheter Cardiovasc Interv",
+    "date": "Dec 21, 2026",
+    "date_ts": 1797828029.0,
+    "tags": [
+      "Structural"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Intravascular Imaging Guidance in Complex Coronary Lesions: 5\u2010Year Outcomes After PCI in a Danish Registry Cohort",
+    "link": "https://onlinelibrary.wiley.com/doi/10.1002/ccd.71030?af=R",
+    "doi": "10.1002/ccd.71030",
+    "journal": "Catheter Cardiovasc Interv",
+    "date": "Dec 21, 2026",
+    "date_ts": 1797827608.0,
+    "tags": [
+      "PCI"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Comprehensive Invasive Hemodynamic Profiling During High\u2010Risk PCI Identifies Patients at Highest Risk of Mortality",
+    "link": "https://onlinelibrary.wiley.com/doi/10.1002/ccd.71090?af=R",
+    "doi": "10.1002/ccd.71090",
+    "journal": "Catheter Cardiovasc Interv",
+    "date": "Dec 21, 2026",
+    "date_ts": 1797827603.0,
+    "tags": [
+      "PCI"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Drug\u2010Coated Balloon\u2013Only Strategy After Calcium Modification in Calcified Coronary Lesions: The CARDIAC Study",
+    "link": "https://onlinelibrary.wiley.com/doi/10.1002/ccd.71108?af=R",
+    "doi": "10.1002/ccd.71108",
+    "journal": "Catheter Cardiovasc Interv",
+    "date": "Dec 21, 2026",
+    "date_ts": 1797827543.0,
+    "tags": [
+      "Other"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Percutaneous Retrieval of a Fractured Entrapped Cutting Balloon by Distal Balloon\u2010Assisted Dislodgement",
+    "link": "https://onlinelibrary.wiley.com/doi/10.1002/ccd.71079?af=R",
+    "doi": "10.1002/ccd.71079",
+    "journal": "Catheter Cardiovasc Interv",
+    "date": "Dec 21, 2026",
+    "date_ts": 1797827401.0,
+    "tags": [
+      "Other"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Clinical Impact of the C\u2010Reactive Protein\u2010Albumin\u2010Lymphocyte Index for Clinical Outcomes in Patients With Lower Extremity Artery Disease Undergoing Endovascular Therapy",
+    "link": "https://onlinelibrary.wiley.com/doi/10.1002/ccd.71122?af=R",
+    "doi": "10.1002/ccd.71122",
+    "journal": "Catheter Cardiovasc Interv",
+    "date": "Dec 21, 2026",
+    "date_ts": 1797827289.0,
+    "tags": [
+      "Other"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Non\u2010Linear Impact of Oversizing in Transcatheter Aortic Valve Implantation With Self\u2010Expanding Valves on Paravalvular Leakage",
+    "link": "https://onlinelibrary.wiley.com/doi/10.1002/ccd.71120?af=R",
+    "doi": "10.1002/ccd.71120",
+    "journal": "Catheter Cardiovasc Interv",
+    "date": "Dec 21, 2026",
+    "date_ts": 1797826649.0,
+    "tags": [
+      "Structural"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Simultaneous Enlargement of the Aortic and Mitral Annuli Using a Chimney Mitral Prosthesis and a Shared Vascular Patch",
+    "link": "https://onlinelibrary.wiley.com/doi/10.1002/ccd.70980?af=R",
+    "doi": "10.1002/ccd.70980",
+    "journal": "Catheter Cardiovasc Interv",
+    "date": "Dec 21, 2026",
+    "date_ts": 1797825701.0,
+    "tags": [
+      "Other"
+    ],
+    "hot": false
+  },
+  {
     "title": "Current indications for pericardiocentesis: physiology, aetiology and purpose",
     "link": "https://doi.org/10.4244/eij-d-26-01065",
     "doi": "10.4244/eij-d-26-01065",
@@ -5922,154 +6066,6 @@
     "date_ts": 1793162802.353278,
     "tags": [
       "Other"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Reply: AVR in Patients With Small Annulus: One Size Does Not Fit All!",
-    "link": "https://www.sciencedirect.com/science/article/pii/S1936879826024180?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "JACC: Cardiovasc Interventions",
-    "date": "Oct 28, 2026",
-    "date_ts": 1793162802.353238,
-    "tags": [
-      "Other"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Full Issue PDF",
-    "link": "https://www.sciencedirect.com/science/article/pii/S1936879826026774?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "JACC: Cardiovasc Interventions",
-    "date": "Oct 28, 2026",
-    "date_ts": 1793162802.353044,
-    "tags": [
-      "Other"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Risk Factors and Predictive Model for In\u2010Stent Restenosis After PCI in Coronary Bifurcation Lesions: A Retrospective Study",
-    "link": "https://onlinelibrary.wiley.com/doi/10.1002/ccd.70954?af=R",
-    "doi": "10.1002/ccd.70954",
-    "journal": "Catheter Cardiovasc Interv",
-    "date": "Oct 27, 2026",
-    "date_ts": 1793084714.0,
-    "tags": [
-      "PCI"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Weekly Journal Scan: PREMIUM evidence that aspirin omission in STEMI patients undergoing primary percutaneous coronary intervention is unjustified and unsafe",
-    "link": "https://doi.org/10.1093/eurheartj/ehag822",
-    "doi": "10.1093/eurheartj/ehag822",
-    "journal": "European Heart Journal",
-    "date": "Oct 27, 2026",
-    "date_ts": 1793059200.0,
-    "tags": [
-      "ACS",
-      "PCI",
-      "Pharmacology"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Coronary micro- and nanoplastics in ST-segment elevation myocardial infarction: antecedent exposure or post-thrombotic enrichment?",
-    "link": "https://doi.org/10.1093/eurheartj/ehag800",
-    "doi": "10.1093/eurheartj/ehag800",
-    "journal": "European Heart Journal",
-    "date": "Oct 27, 2026",
-    "date_ts": 1793059200.0,
-    "tags": [
-      "ACS"
-    ],
-    "hot": false
-  },
-  {
-    "title": "A randomised non-inferiority trial of CCTA guidance versus IVUS guidance for PCI: rationale and design of the P4 clinical trial",
-    "link": "https://doi.org/10.4244/eij-d-26-00924",
-    "doi": "10.4244/eij-d-26-00924",
-    "journal": "EuroIntervention",
-    "date": "Nov 01, 2026",
-    "date_ts": 1793491200.0,
-    "tags": [
-      "PCI",
-      "Imaging"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Cardiac Allograft Vasculopathy Demonstrated by Coronary Angiography and Histopathological Correlates",
-    "link": "https://doi.org/10.1161/circulationaha.126.082229",
-    "doi": "10.1161/circulationaha.126.082229",
-    "journal": "Circulation",
-    "date": "Oct 27, 2026",
-    "date_ts": 1793059200.0,
-    "tags": [
-      "Imaging"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Optimizing US Prehospital Care of ST-Segment\u2013Elevation Myocardial Infarction Because Time Is Life, Not Just Muscle",
-    "link": "https://doi.org/10.1161/circulationaha.126.081889",
-    "doi": "10.1161/circulationaha.126.081889",
-    "journal": "Circulation",
-    "date": "Oct 27, 2026",
-    "date_ts": 1793059200.0,
-    "tags": [
-      "ACS"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Price Variation in Outpatient Percutaneous Coronary Intervention",
-    "link": "https://doi.org/10.1161/circulationaha.126.081539",
-    "doi": "10.1161/circulationaha.126.081539",
-    "journal": "Circulation",
-    "date": "Oct 27, 2026",
-    "date_ts": 1793059200.0,
-    "tags": [
-      "PCI"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Evaluation of CardiaZn Pediatric Biodegradable Stent in a Long\u2010Term Animal Model",
-    "link": "https://onlinelibrary.wiley.com/doi/10.1002/ccd.70951?af=R",
-    "doi": "10.1002/ccd.70951",
-    "journal": "Catheter Cardiovasc Interv",
-    "date": "Oct 26, 2026",
-    "date_ts": 1792991699.0,
-    "tags": [
-      "Other"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Fifth Universal Definition of Myocardial Infarction and an update on lipoprotein(a) and inflammation",
-    "link": "https://doi.org/10.1093/eurheartj/ehag840",
-    "doi": "10.1093/eurheartj/ehag840",
-    "journal": "European Heart Journal",
-    "date": "Oct 21, 2026",
-    "date_ts": 1792540800.0,
-    "tags": [
-      "ACS"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Complete, But Not All at Once: Older Adults and Timing of Nonculprit Revascularization in STEMI",
-    "link": "https://www.sciencedirect.com/science/article/pii/S1936879826024222?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "JACC: Cardiovasc Interventions",
-    "date": "Oct 25, 2026",
-    "date_ts": 1792900277.017613,
-    "tags": [
-      "ACS",
-      "PCI"
     ],
     "hot": false
   }
