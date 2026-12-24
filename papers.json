@@ -1,5 +1,78 @@
 [
   {
+    "title": "Early Bioprosthetic Mitral Valve Failure in a Young Female: Case Report and Overview of Current Evidence",
+    "link": "https://onlinelibrary.wiley.com/doi/10.1002/ccd.71109?af=R",
+    "doi": "10.1002/ccd.71109",
+    "journal": "Catheter Cardiovasc Interv",
+    "date": "Dec 23, 2026",
+    "date_ts": 1798010435.0,
+    "tags": [
+      "Other"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Drug\u2010Coated Balloon\u2013Based Versus Drug\u2010Eluting Stent\u2013Only PCI in Patients With Left Ventricular Dysfunction: A Propensity\u2010Matched Registry Analysis",
+    "link": "https://onlinelibrary.wiley.com/doi/10.1002/ccd.71102?af=R",
+    "doi": "10.1002/ccd.71102",
+    "journal": "Catheter Cardiovasc Interv",
+    "date": "Dec 23, 2026",
+    "date_ts": 1798009642.0,
+    "tags": [
+      "PCI"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Challenging Percutaneous Coronary Intervention in a Severely Angulated Anomalous Circumflex Artery Originating From the Right Coronary Artery",
+    "link": "https://onlinelibrary.wiley.com/doi/10.1002/ccd.71136?af=R",
+    "doi": "10.1002/ccd.71136",
+    "journal": "Catheter Cardiovasc Interv",
+    "date": "Dec 23, 2026",
+    "date_ts": 1798008683.0,
+    "tags": [
+      "PCI"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Transjugular Harmony Transcatheter Heart Valve Implantation in a Massively Dilated Right Ventricular Outflow Tract With Occluded Femoral Venous Access",
+    "link": "https://onlinelibrary.wiley.com/doi/10.1002/ccd.71131?af=R",
+    "doi": "10.1002/ccd.71131",
+    "journal": "Catheter Cardiovasc Interv",
+    "date": "Dec 23, 2026",
+    "date_ts": 1798008437.0,
+    "tags": [
+      "Other"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Mineralocorticoid Receptor Antagonist Therapy and Long\u2010Term Outcomes in Post\u2010PCI Acute Myocardial Infarction With HFrEF",
+    "link": "https://onlinelibrary.wiley.com/doi/10.1002/ccd.71101?af=R",
+    "doi": "10.1002/ccd.71101",
+    "journal": "Catheter Cardiovasc Interv",
+    "date": "Dec 23, 2026",
+    "date_ts": 1798008316.0,
+    "tags": [
+      "ACS",
+      "PCI"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Safety and Clinical Outcomes of Reused Ethylene Oxide\u2013Sterilized Cardiac Resynchronization Therapy Pacemakers (CRT\u2010P) Compared With New Devices in Resource\u2010Limited Settings: A Single\u2010Center Retrospective Observational Comparative Study",
+    "link": "https://onlinelibrary.wiley.com/doi/10.1002/ccd.71112?af=R",
+    "doi": "10.1002/ccd.71112",
+    "journal": "Catheter Cardiovasc Interv",
+    "date": "Dec 23, 2026",
+    "date_ts": 1798007213.0,
+    "tags": [
+      "Other"
+    ],
+    "hot": false
+  },
+  {
     "title": "Correction to \u201cDebris Embolization to the Lung After a Bioprosthetic (Mitroflow\u00ae) Valve Fracture\u201d",
     "link": "https://onlinelibrary.wiley.com/doi/10.1002/ccd.71088?af=R",
     "doi": "10.1002/ccd.71088",
@@ -5992,78 +6065,6 @@
     "journal": "JACC: Cardiovasc Interventions",
     "date": "Oct 28, 2026",
     "date_ts": 1793162802.353531,
-    "tags": [
-      "Other"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Cerebral Embolism in Transfemoral Carotid Artery Stenting Using Proximal Protection and MicroNet-Covered Stents: PROXGUARD Study",
-    "link": "https://www.sciencedirect.com/science/article/pii/S1936879826025276?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "JACC: Cardiovasc Interventions",
-    "date": "Oct 28, 2026",
-    "date_ts": 1793162802.353496,
-    "tags": [
-      "Other"
-    ],
-    "hot": false
-  },
-  {
-    "title": "ROBIN to the Rescue: Balloon Laceration for LVOT Obstruction After Incomplete LAMPOON in Valve-in-Ring TMVR",
-    "link": "https://www.sciencedirect.com/science/article/pii/S1936879826024155?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "JACC: Cardiovasc Interventions",
-    "date": "Oct 28, 2026",
-    "date_ts": 1793162802.353461,
-    "tags": [
-      "Other"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Pulmonary Artery Dissection Identified by Optical Coherence Tomography in Takayasu Arteritis",
-    "link": "https://www.sciencedirect.com/science/article/pii/S1936879826024167?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "JACC: Cardiovasc Interventions",
-    "date": "Oct 28, 2026",
-    "date_ts": 1793162802.353426,
-    "tags": [
-      "Imaging"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Dynamic Common Iliac Vein Compression by the Adjacent Intestine Revealed by Intravascular Ultrasound",
-    "link": "https://www.sciencedirect.com/science/article/pii/S1936879826021977?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "JACC: Cardiovasc Interventions",
-    "date": "Oct 28, 2026",
-    "date_ts": 1793162802.353391,
-    "tags": [
-      "Imaging"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Snare-Guided Repositioning of a Vascular Plug Device for Device-Related Hemolytic Anemia",
-    "link": "https://www.sciencedirect.com/science/article/pii/S1936879826021643?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "JACC: Cardiovasc Interventions",
-    "date": "Oct 28, 2026",
-    "date_ts": 1793162802.353356,
-    "tags": [
-      "Other"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Beyond Annular Size: Defining the Surgical Comparator in PARTNER 3",
-    "link": "https://www.sciencedirect.com/science/article/pii/S1936879826024179?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "JACC: Cardiovasc Interventions",
-    "date": "Oct 28, 2026",
-    "date_ts": 1793162802.353317,
     "tags": [
       "Other"
     ],
