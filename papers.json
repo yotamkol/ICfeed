@@ -1,5 +1,65 @@
 [
   {
+    "title": "Delayed Left Ventricular Embolization After Transcatheter Aortic Valve Implantation: Surgical Findings of Persistent Calcified Commissural Fusion",
+    "link": "https://onlinelibrary.wiley.com/doi/10.1002/ccd.71144?af=R",
+    "doi": "10.1002/ccd.71144",
+    "journal": "Catheter Cardiovasc Interv",
+    "date": "Dec 24, 2026",
+    "date_ts": 1798090335.0,
+    "tags": [
+      "Structural"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Cardiac Surgery and Interventional Cardiology in 2036 From Convergence to Specialization",
+    "link": "https://onlinelibrary.wiley.com/doi/10.1002/ccd.71124?af=R",
+    "doi": "10.1002/ccd.71124",
+    "journal": "Catheter Cardiovasc Interv",
+    "date": "Dec 24, 2026",
+    "date_ts": 1798088060.0,
+    "tags": [
+      "Other"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Overlap\u2010View 3D Wiring in Chronic Total Occlusion Percutaneous Coronary Intervention: First Clinical Evaluation",
+    "link": "https://onlinelibrary.wiley.com/doi/10.1002/ccd.71106?af=R",
+    "doi": "10.1002/ccd.71106",
+    "journal": "Catheter Cardiovasc Interv",
+    "date": "Dec 24, 2026",
+    "date_ts": 1798087909.0,
+    "tags": [
+      "PCI"
+    ],
+    "hot": false
+  },
+  {
+    "title": "First\u2010in\u2010Human Experience of Vascular Closure With xDot Access Management System",
+    "link": "https://onlinelibrary.wiley.com/doi/10.1002/ccd.71029?af=R",
+    "doi": "10.1002/ccd.71029",
+    "journal": "Catheter Cardiovasc Interv",
+    "date": "Dec 23, 2026",
+    "date_ts": 1798030843.0,
+    "tags": [
+      "Other"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Anemia and Timing of Complete Revascularization",
+    "link": "https://doi.org/10.1001/jamacardio.2026.5835",
+    "doi": "10.1001/jamacardio.2026.5835",
+    "journal": "JAMA Cardiology",
+    "date": "Dec 23, 2026",
+    "date_ts": 1797984000.0,
+    "tags": [
+      "PCI"
+    ],
+    "hot": false
+  },
+  {
     "title": "Early Bioprosthetic Mitral Valve Failure in a Young Female: Case Report and Overview of Current Evidence",
     "link": "https://onlinelibrary.wiley.com/doi/10.1002/ccd.71109?af=R",
     "doi": "10.1002/ccd.71109",
@@ -6007,66 +6067,6 @@
     "date_ts": 1793162802.353694,
     "tags": [
       "Structural"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Beyond Procedural Success: Recurrent Mitral Regurgitation After Edge-to-Edge Repair in Perspective",
-    "link": "https://www.sciencedirect.com/science/article/pii/S1936879826021783?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "JACC: Cardiovasc Interventions",
-    "date": "Oct 28, 2026",
-    "date_ts": 1793162802.353661,
-    "tags": [
-      "Structural"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Two-Year Outcomes of the Prospective THRILLER Registry on Popliteal and Infrapopliteal Endovascular Interventions for CLTI",
-    "link": "https://www.sciencedirect.com/science/article/pii/S193687982602412X?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "JACC: Cardiovasc Interventions",
-    "date": "Oct 28, 2026",
-    "date_ts": 1793162802.353627,
-    "tags": [
-      "Other"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Beyond Technical Success: Lessons From THRILLER",
-    "link": "https://www.sciencedirect.com/science/article/pii/S1936879826024143?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "JACC: Cardiovasc Interventions",
-    "date": "Oct 28, 2026",
-    "date_ts": 1793162802.353599,
-    "tags": [
-      "Other"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Improving the Conversation Around Mechanical Thrombectomy for Acute Pulmonary Embolism: STORM-PE",
-    "link": "https://www.sciencedirect.com/science/article/pii/S193687982602532X?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "JACC: Cardiovasc Interventions",
-    "date": "Oct 28, 2026",
-    "date_ts": 1793162802.353566,
-    "tags": [
-      "Other"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Pulmonary Index of Microcirculatory Resistance: A Novel Hemodynamic Index for Invasively Assessing the Pulmonary Microvasculature",
-    "link": "https://www.sciencedirect.com/science/article/pii/S1936879826023940?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "JACC: Cardiovasc Interventions",
-    "date": "Oct 28, 2026",
-    "date_ts": 1793162802.353531,
-    "tags": [
-      "Other"
     ],
     "hot": false
   }
