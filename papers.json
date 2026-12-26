@@ -1,5 +1,41 @@
 [
   {
+    "title": "Optimization\u2010Based Gradient Boost\u2010Enabled Deep Convolutional Network for Non\u2010ST\u2010Elevation Myocardial Infarction Diagnosis",
+    "link": "https://onlinelibrary.wiley.com/doi/10.1002/ccd.71135?af=R",
+    "doi": "10.1002/ccd.71135",
+    "journal": "Catheter Cardiovasc Interv",
+    "date": "Dec 24, 2026",
+    "date_ts": 1798114366.0,
+    "tags": [
+      "ACS"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Chronic Total Occlusion Modification After Unsuccessful Percutaneous Coronary Intervention: An Analysis of the Latin American Chronic Total Occlusion Registry",
+    "link": "https://onlinelibrary.wiley.com/doi/10.1002/ccd.71099?af=R",
+    "doi": "10.1002/ccd.71099",
+    "journal": "Catheter Cardiovasc Interv",
+    "date": "Dec 24, 2026",
+    "date_ts": 1798108025.0,
+    "tags": [
+      "PCI"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Retrograde Thrombolysis for the Aneurysmal Coronary Artery",
+    "link": "https://onlinelibrary.wiley.com/doi/10.1002/ccd.71138?af=R",
+    "doi": "10.1002/ccd.71138",
+    "journal": "Catheter Cardiovasc Interv",
+    "date": "Dec 24, 2026",
+    "date_ts": 1798107768.0,
+    "tags": [
+      "Other"
+    ],
+    "hot": false
+  },
+  {
     "title": "Delayed Left Ventricular Embolization After Transcatheter Aortic Valve Implantation: Surgical Findings of Persistent Calcified Commissural Fusion",
     "link": "https://onlinelibrary.wiley.com/doi/10.1002/ccd.71144?af=R",
     "doi": "10.1002/ccd.71144",
@@ -6031,42 +6067,6 @@
     "date_ts": 1793162802.353788,
     "tags": [
       "PCI"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Periprocedural Pulmonary Hypertension and Outcomes After Mitral Valve Transcatheter Edge-to-Edge Repair",
-    "link": "https://www.sciencedirect.com/science/article/pii/S1936879826024106?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "JACC: Cardiovasc Interventions",
-    "date": "Oct 28, 2026",
-    "date_ts": 1793162802.353757,
-    "tags": [
-      "Other"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Pulmonary Pressure Trajectories After Mitral TEER: Beyond Baseline Risk",
-    "link": "https://www.sciencedirect.com/science/article/pii/S1936879826025410?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "JACC: Cardiovasc Interventions",
-    "date": "Oct 28, 2026",
-    "date_ts": 1793162802.353727,
-    "tags": [
-      "Other"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Impact of Recurrent Mitral Regurgitation Following Mitral Transcatheter Edge-to-Edge Repair on Long-Term Outcomes",
-    "link": "https://www.sciencedirect.com/science/article/pii/S1936879826020832?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "JACC: Cardiovasc Interventions",
-    "date": "Oct 28, 2026",
-    "date_ts": 1793162802.353694,
-    "tags": [
-      "Structural"
     ],
     "hot": false
   }
