@@ -1,5 +1,17 @@
 [
   {
+    "title": "Coronary-Bronchial Artery Fistula Arising From the Proximal Right Coronary Artery",
+    "link": "https://doi.org/10.25270/jic/26.00422",
+    "doi": "10.25270/jic/26.00422",
+    "journal": "J Invasive Cardiology",
+    "date": "Dec 28, 2026",
+    "date_ts": 1798435451.685091,
+    "tags": [
+      "Other"
+    ],
+    "hot": false
+  },
+  {
     "title": "Optimization\u2010Based Gradient Boost\u2010Enabled Deep Convolutional Network for Non\u2010ST\u2010Elevation Myocardial Infarction Diagnosis",
     "link": "https://onlinelibrary.wiley.com/doi/10.1002/ccd.71135?af=R",
     "doi": "10.1002/ccd.71135",
@@ -6053,18 +6065,6 @@
     "journal": "JACC: Cardiovasc Interventions",
     "date": "Oct 28, 2026",
     "date_ts": 1793162802.353816,
-    "tags": [
-      "PCI"
-    ],
-    "hot": false
-  },
-  {
-    "title": "The Second Generation of Coronary Lithotripsy",
-    "link": "https://www.sciencedirect.com/science/article/pii/S1936879826024118?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "JACC: Cardiovasc Interventions",
-    "date": "Oct 28, 2026",
-    "date_ts": 1793162802.353788,
     "tags": [
       "PCI"
     ],
