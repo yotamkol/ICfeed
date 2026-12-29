@@ -1,5 +1,17 @@
 [
   {
+    "title": "Next\u2010Generation Quantitative Flow Ratio With Fractal Scaling: Validation Against Pressure\u2010Wire Fractional Flow Reserve",
+    "link": "https://onlinelibrary.wiley.com/doi/10.1002/ccd.71105?af=R",
+    "doi": "10.1002/ccd.71105",
+    "journal": "Catheter Cardiovasc Interv",
+    "date": "Dec 28, 2026",
+    "date_ts": 1798445769.0,
+    "tags": [
+      "Imaging"
+    ],
+    "hot": false
+  },
+  {
     "title": "Coronary-Bronchial Artery Fistula Arising From the Proximal Right Coronary Artery",
     "link": "https://doi.org/10.25270/jic/26.00422",
     "doi": "10.25270/jic/26.00422",
@@ -6053,18 +6065,6 @@
     "journal": "JACC: Cardiovasc Interventions",
     "date": "Oct 28, 2026",
     "date_ts": 1793162802.353847,
-    "tags": [
-      "PCI"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Safety and Effectiveness of a Novel Laser-Based Intravascular Lithotripsy System for Coronary Calcium: FRACTURE Study",
-    "link": "https://www.sciencedirect.com/science/article/pii/S1936879826024131?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "JACC: Cardiovasc Interventions",
-    "date": "Oct 28, 2026",
-    "date_ts": 1793162802.353816,
     "tags": [
       "PCI"
     ],
