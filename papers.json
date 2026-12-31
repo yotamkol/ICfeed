@@ -1,5 +1,102 @@
 [
   {
+    "title": "Glycaemic status before percutaneous coronary intervention: a marker of risk, not a criterion for the timing of revascularization",
+    "link": "https://doi.org/10.1093/eurheartj/ehag693",
+    "doi": "10.1093/eurheartj/ehag693",
+    "journal": "European Heart Journal",
+    "date": "Dec 30, 2026",
+    "date_ts": 1798588800.0,
+    "tags": [
+      "PCI"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Prognostic glycaemic status should not determine treatment priority after percutaneous coronary intervention",
+    "link": "https://doi.org/10.1093/eurheartj/ehag690",
+    "doi": "10.1093/eurheartj/ehag690",
+    "journal": "European Heart Journal",
+    "date": "Dec 30, 2026",
+    "date_ts": 1798588800.0,
+    "tags": [
+      "PCI"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Acute coronary syndrome caused by bilateral coronary ostial embolism from a calcified lesion in the ascending aorta",
+    "link": "https://doi.org/10.1093/eurheartj/ehag1045",
+    "doi": "10.1093/eurheartj/ehag1045",
+    "journal": "European Heart Journal",
+    "date": "Dec 30, 2026",
+    "date_ts": 1798588800.0,
+    "tags": [
+      "ACS"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Amulet vs Watchman FLX for Left Atrial Appendage Closure",
+    "link": "https://doi.org/10.1001/jamacardio.2026.5843",
+    "doi": "10.1001/jamacardio.2026.5843",
+    "journal": "JAMA Cardiology",
+    "date": "Dec 30, 2026",
+    "date_ts": 1798588800.0,
+    "tags": [
+      "Structural"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Prognostic Value of Infarct Tissue Morphology After ST-Segment Elevation Myocardial Infarction",
+    "link": "https://doi.org/10.1001/jamacardio.2026.6103",
+    "doi": "10.1001/jamacardio.2026.6103",
+    "journal": "JAMA Cardiology",
+    "date": "Dec 30, 2026",
+    "date_ts": 1798588800.0,
+    "tags": [
+      "ACS"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Outcomes After Angiography-Derived Fractional Flow Reserve\u2013 and Intravascular Ultrasound\u2013Guided PCI",
+    "link": "https://doi.org/10.1001/jamacardio.2026.6091",
+    "doi": "10.1001/jamacardio.2026.6091",
+    "journal": "JAMA Cardiology",
+    "date": "Dec 30, 2026",
+    "date_ts": 1798588800.0,
+    "tags": [
+      "PCI",
+      "Imaging"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Revascularization of Intermediate Coronary Stenoses\u2014Less Is More or More Is Less?",
+    "link": "https://doi.org/10.1001/jamacardio.2026.6252",
+    "doi": "10.1001/jamacardio.2026.6252",
+    "journal": "JAMA Cardiology",
+    "date": "Dec 30, 2026",
+    "date_ts": 1798588800.0,
+    "tags": [
+      "PCI"
+    ],
+    "hot": false
+  },
+  {
+    "title": "4D Intracardiac Echocardiography Guided T\u2010TEER in a Patient With Dual Chamber Leadless Pace\u2010Maker",
+    "link": "https://onlinelibrary.wiley.com/doi/10.1002/ccd.71129?af=R",
+    "doi": "10.1002/ccd.71129",
+    "journal": "Catheter Cardiovasc Interv",
+    "date": "Dec 29, 2026",
+    "date_ts": 1798549935.0,
+    "tags": [
+      "Other"
+    ],
+    "hot": false
+  },
+  {
     "title": "Editorial Board",
     "link": "https://www.sciencedirect.com/science/article/pii/S1936879826033121?dgcid=rss_sd_all",
     "doi": null,
@@ -5965,104 +6062,6 @@
     "date_ts": 1793596014.472176,
     "tags": [
       "Structural"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Sirolimus- Versus Everolimus-Eluting Stents With Contemporary PCI in Three-Vessel Disease: The Multivessel TALENT Randomized Noninferiority Trial",
-    "link": "https://www.sciencedirect.com/science/article/pii/S1936879826029602?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "JACC: Cardiovasc Interventions",
-    "date": "Nov 02, 2026",
-    "date_ts": 1793596014.472141,
-    "tags": [
-      "PCI"
-    ],
-    "hot": false
-  },
-  {
-    "title": "One Lesion, Two Perspectives: Next-Generation Hybrid IVUS-OFDI Guidance for Complex Percutaneous Coronary Intervention",
-    "link": "https://www.sciencedirect.com/science/article/pii/S1936879826025422?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "JACC: Cardiovasc Interventions",
-    "date": "Nov 02, 2026",
-    "date_ts": 1793596014.472108,
-    "tags": [
-      "PCI",
-      "Imaging"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Prognostic Impact of Discharge Transprosthetic Tricuspid Gradient After Transcatheter Tricuspid Valve Replacement: The TRIPLACE Registry",
-    "link": "https://www.sciencedirect.com/science/article/pii/S1936879826029109?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "JACC: Cardiovasc Interventions",
-    "date": "Nov 02, 2026",
-    "date_ts": 1793596014.47207,
-    "tags": [
-      "Structural"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Extrinsic Left Main Coronary Compression Caused by Delayed Periaortic Hematoma After Aortic Valve Replacement",
-    "link": "https://www.sciencedirect.com/science/article/pii/S1936879826027020?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "JACC: Cardiovasc Interventions",
-    "date": "Nov 02, 2026",
-    "date_ts": 1793596014.472027,
-    "tags": [
-      "PCI"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Transcatheter Tricuspid Valve-in-Valve and Valve-in-Ring Implantation: the TRIVIR registry",
-    "link": "https://www.sciencedirect.com/science/article/pii/S1936879826029626?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "JACC: Cardiovasc Interventions",
-    "date": "Nov 02, 2026",
-    "date_ts": 1793596014.471985,
-    "tags": [
-      "Structural"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Renal Outcomes With Staged Versus Concomitant PCI and TAVR: A Systematic Review and Meta-Analysis",
-    "link": "https://www.sciencedirect.com/science/article/pii/S1936879826024234?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "JACC: Cardiovasc Interventions",
-    "date": "Nov 02, 2026",
-    "date_ts": 1793596014.471757,
-    "tags": [
-      "PCI",
-      "Structural"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Intravascular imaging to guide PCI in the era of neutral trials: does a Class I recommendation remain justified?",
-    "link": "https://doi.org/10.4244/eij-e-26-00015",
-    "doi": "10.4244/eij-e-26-00015",
-    "journal": "EuroIntervention",
-    "date": "Nov 01, 2026",
-    "date_ts": 1793491200.0,
-    "tags": [
-      "PCI"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Reply: Mechanistic promise or clinical proof? Reconsidering side branch drug-coated balloon therapy",
-    "link": "https://doi.org/10.4244/eij-d-26-01026",
-    "doi": "10.4244/eij-d-26-01026",
-    "journal": "EuroIntervention",
-    "date": "Nov 01, 2026",
-    "date_ts": 1793491200.0,
-    "tags": [
-      "Other"
     ],
     "hot": false
   }
