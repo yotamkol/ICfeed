@@ -1,5 +1,143 @@
 [
   {
+    "title": "[Articles] Cangrelor versus crushed ticagrelor in acute myocardial infarction complicated by cardiogenic shock (DAPT-SHOCK-AMI): a randomised, double-blind trial",
+    "link": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)00976-1/fulltext?rss=yes",
+    "doi": "10.1016/S0140-6736(26)00976-1",
+    "journal": "Lancet",
+    "date": "Jan 01, 2027",
+    "date_ts": 1798782927.516454,
+    "tags": [
+      "ACS",
+      "Devices",
+      "Pharmacology"
+    ],
+    "hot": false
+  },
+  {
+    "title": "[Comment] Cangrelor for myocardial infarction-related cardiogenic shock",
+    "link": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)01152-9/fulltext?rss=yes",
+    "doi": "10.1016/S0140-6736(26)01152-9",
+    "journal": "Lancet",
+    "date": "Jan 01, 2027",
+    "date_ts": 1798782927.516294,
+    "tags": [
+      "ACS",
+      "Devices",
+      "Pharmacology"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Planned Bioadaptor Stenting for Atherosclerotic Stenosis Extending Into a Myocardial Bridge: A Case Report",
+    "link": "https://onlinelibrary.wiley.com/doi/10.1002/ccd.71153?af=R",
+    "doi": "10.1002/ccd.71153",
+    "journal": "Catheter Cardiovasc Interv",
+    "date": "Dec 31, 2026",
+    "date_ts": 1798693283.0,
+    "tags": [
+      "Pharmacology"
+    ],
+    "hot": false
+  },
+  {
+    "title": "The Carotid Artery Risk Score and In\u2010Hospital Cerebrovascular Events After Carotid Artery Stenting in Symptomatic Patients",
+    "link": "https://onlinelibrary.wiley.com/doi/10.1002/ccd.71156?af=R",
+    "doi": "10.1002/ccd.71156",
+    "journal": "Catheter Cardiovasc Interv",
+    "date": "Dec 31, 2026",
+    "date_ts": 1798693184.0,
+    "tags": [
+      "Other"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Early Invasive Versus Conservative Strategy in Older Patients With Non\u2010ST\u2010Elevation Myocardial Infarction: A Target Trial Emulation",
+    "link": "https://onlinelibrary.wiley.com/doi/10.1002/ccd.71150?af=R",
+    "doi": "10.1002/ccd.71150",
+    "journal": "Catheter Cardiovasc Interv",
+    "date": "Dec 31, 2026",
+    "date_ts": 1798692353.0,
+    "tags": [
+      "ACS"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Real\u2010World Outcomes of Drug\u2010Coated Balloon Use in Native Coronary Artery Disease in an Egyptian Cohort",
+    "link": "https://onlinelibrary.wiley.com/doi/10.1002/ccd.71158?af=R",
+    "doi": "10.1002/ccd.71158",
+    "journal": "Catheter Cardiovasc Interv",
+    "date": "Dec 31, 2026",
+    "date_ts": 1798692175.0,
+    "tags": [
+      "Other"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Clinical Outcomes of Patients With Chronic Total Occlusions Left on Conservative Therapy After Guideline\u2010Directed Patient Management",
+    "link": "https://onlinelibrary.wiley.com/doi/10.1002/ccd.71118?af=R",
+    "doi": "10.1002/ccd.71118",
+    "journal": "Catheter Cardiovasc Interv",
+    "date": "Dec 31, 2026",
+    "date_ts": 1798691974.0,
+    "tags": [
+      "PCI"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Three\u2010Dimensional Intravascular Ultrasound\u2010Guided Wiring for Peripheral Chronic Total Occlusions: From Intraplaque Tracking to Directional Re\u2010Entry",
+    "link": "https://onlinelibrary.wiley.com/doi/10.1002/ccd.71154?af=R",
+    "doi": "10.1002/ccd.71154",
+    "journal": "Catheter Cardiovasc Interv",
+    "date": "Dec 31, 2026",
+    "date_ts": 1798691839.0,
+    "tags": [
+      "PCI",
+      "Imaging"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Correction to \u201cTrans\u2010Patch Retrograde Re\u2010Entry During Hybrid Revascularization of an External Iliac Artery Chronic Total Occlusion: A Technical Note and Review of Re\u2010Entry Strategies\u201d",
+    "link": "https://onlinelibrary.wiley.com/doi/10.1002/ccd.71145?af=R",
+    "doi": "10.1002/ccd.71145",
+    "journal": "Catheter Cardiovasc Interv",
+    "date": "Dec 31, 2026",
+    "date_ts": 1798691699.0,
+    "tags": [
+      "PCI"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Endovascular Isolation of True and False Unruptured Splenic Artery Aneurysms Using the Penumbra Occlusion Device: A Single\u2010Center Retrospective Experience",
+    "link": "https://onlinelibrary.wiley.com/doi/10.1002/ccd.71159?af=R",
+    "doi": "10.1002/ccd.71159",
+    "journal": "Catheter Cardiovasc Interv",
+    "date": "Dec 31, 2026",
+    "date_ts": 1798691242.0,
+    "tags": [
+      "Other"
+    ],
+    "hot": false
+  },
+  {
+    "title": "Stent Coverage and 5\u2010Year Outcomes After Intravascular Ultrasound\u2010Guided Complex PCI: A Post Hoc Analysis of RENOVATE\u2010COMPLEX\u2010PCI",
+    "link": "https://onlinelibrary.wiley.com/doi/10.1002/ccd.71157?af=R",
+    "doi": "10.1002/ccd.71157",
+    "journal": "Catheter Cardiovasc Interv",
+    "date": "Dec 31, 2026",
+    "date_ts": 1798691117.0,
+    "tags": [
+      "PCI",
+      "Imaging"
+    ],
+    "hot": false
+  },
+  {
     "title": "Glycaemic status before percutaneous coronary intervention: a marker of risk, not a criterion for the timing of revascularization",
     "link": "https://doi.org/10.1093/eurheartj/ehag693",
     "doi": "10.1093/eurheartj/ehag693",
@@ -5928,138 +6066,6 @@
     "journal": "JACC",
     "date": "Nov 02, 2026",
     "date_ts": 1793596015.397141,
-    "tags": [
-      "Structural"
-    ],
-    "hot": false
-  },
-  {
-    "title": "TCT-1517 National Trends, In-Hospital Outcomes, and Sociodemographic Disparities in Transcatheter Mitral Valve Interventions for Mitral Regurgitation",
-    "link": "https://www.sciencedirect.com/science/article/pii/S0735109726096518?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "JACC",
-    "date": "Nov 02, 2026",
-    "date_ts": 1793596015.397064,
-    "tags": [
-      "Structural"
-    ],
-    "hot": false
-  },
-  {
-    "title": "TCT-1520 Contemporary Outcomes of Chronic Total Occlusion Percutaneous Coronary Intervention: Update on Prospective Global Registry for the Study of Chronic Total Occlusion Intervention (PROGRESS-CTO)",
-    "link": "https://www.sciencedirect.com/science/article/pii/S0735109726096555?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "JACC",
-    "date": "Nov 02, 2026",
-    "date_ts": 1793596015.397,
-    "tags": [
-      "PCI"
-    ],
-    "hot": false
-  },
-  {
-    "title": "TCT-1522 Outcomes of Mitral Transcatheter Edge-to-Edge Repair for Recurrent Mitral Regurgitation After Prior Surgical Mitral Valve Repair: Insights From the STS/ACC TVT Registry",
-    "link": "https://www.sciencedirect.com/science/article/pii/S0735109726096579?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "JACC",
-    "date": "Nov 02, 2026",
-    "date_ts": 1793596015.396953,
-    "tags": [
-      "Structural"
-    ],
-    "hot": false
-  },
-  {
-    "title": "TCT-1523 Stenotic vs. Regurgitant Failure of Transcatheter Valves: Impact on Redo-TAVR Outcomes in the ReTAVI Registry",
-    "link": "https://www.sciencedirect.com/science/article/pii/S0735109726096580?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "JACC",
-    "date": "Nov 02, 2026",
-    "date_ts": 1793596015.39691,
-    "tags": [
-      "Structural"
-    ],
-    "hot": false
-  },
-  {
-    "title": "TCT-1533 SONOthrombolysis in patients with an ST-segment Elevation Myocardial Infarction with fibrinoLYSIS: The SONOSTEMI-LYSIS Trial",
-    "link": "https://www.sciencedirect.com/science/article/pii/S0735109726096646?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "JACC",
-    "date": "Nov 02, 2026",
-    "date_ts": 1793596015.396806,
-    "tags": [
-      "ACS"
-    ],
-    "hot": false
-  },
-  {
-    "title": "TCT-1539 Dual Lumen Extracorporeal Membrane Oxygenation (ECMO) Catheter With A Single-Entry Port For Veno-Arterial (VA) ECMO Bypassing The Right Heart And Lungs",
-    "link": "https://www.sciencedirect.com/science/article/pii/S0735109726096713?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "JACC",
-    "date": "Nov 02, 2026",
-    "date_ts": 1793596015.396683,
-    "tags": [
-      "Devices"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Posterior Leaflet Restoration for Secondary Mitral Regurgitation: EXPLORE MR Results",
-    "link": "https://www.sciencedirect.com/science/article/pii/S1936879826029171?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "JACC: Cardiovasc Interventions",
-    "date": "Nov 02, 2026",
-    "date_ts": 1793596014.472309,
-    "tags": [
-      "Structural"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Paradoxical 1-Year Improvement in Right Ventricular Function After Transcatheter Tricuspid Valve Replacement: A Cardiac CTA Analysis",
-    "link": "https://www.sciencedirect.com/science/article/pii/S1936879826025458?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "JACC: Cardiovasc Interventions",
-    "date": "Nov 02, 2026",
-    "date_ts": 1793596014.472275,
-    "tags": [
-      "Structural"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Targeted Transcatheter Mitral Edge-to-Edge Repair for Dynamic Systolic Anterior Motion After Mitral Valve Repair",
-    "link": "https://www.sciencedirect.com/science/article/pii/S1936879826029213?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "JACC: Cardiovasc Interventions",
-    "date": "Nov 02, 2026",
-    "date_ts": 1793596014.472243,
-    "tags": [
-      "Structural"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Fully Retrievable Self-Expanding Short-Frame Valve for Aortic Regurgitation: A Multicenter Real-World Analysis",
-    "link": "https://www.sciencedirect.com/science/article/pii/S1936879826029055?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "JACC: Cardiovasc Interventions",
-    "date": "Nov 02, 2026",
-    "date_ts": 1793596014.472209,
-    "tags": [
-      "Other"
-    ],
-    "hot": false
-  },
-  {
-    "title": "Thirty-Day Outcomes of a Dedicated Transcatheter Occlusion Device for Paravalvular Leak Closure: The PARADIGM Study",
-    "link": "https://www.sciencedirect.com/science/article/pii/S1936879826029614?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "JACC: Cardiovasc Interventions",
-    "date": "Nov 02, 2026",
-    "date_ts": 1793596014.472176,
     "tags": [
       "Structural"
     ],
