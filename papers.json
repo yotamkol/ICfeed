@@ -1,5 +1,29 @@
 [
   {
+    "title": "Percutaneous Extraction of an Entrapped Coronary Stent During Rotational Atherectomy: A Staged, High\u2010Risk Complex PCI Case",
+    "link": "https://onlinelibrary.wiley.com/doi/10.1002/ccd.71141?af=R",
+    "doi": "10.1002/ccd.71141",
+    "journal": "Catheter Cardiovasc Interv",
+    "date": "Dec 31, 2026",
+    "date_ts": 1798722470.0,
+    "tags": [
+      "PCI"
+    ],
+    "hot": false
+  },
+  {
+    "title": "\u201cAntegrade\u201d CART (A\u2010CART): A Bailout Technique for Unsafe Wire Course After Reverse CART in CTO PCI",
+    "link": "https://onlinelibrary.wiley.com/doi/10.1002/ccd.71155?af=R",
+    "doi": "10.1002/ccd.71155",
+    "journal": "Catheter Cardiovasc Interv",
+    "date": "Dec 31, 2026",
+    "date_ts": 1798722322.0,
+    "tags": [
+      "PCI"
+    ],
+    "hot": false
+  },
+  {
     "title": "[Articles] Cangrelor versus crushed ticagrelor in acute myocardial infarction complicated by cardiogenic shock (DAPT-SHOCK-AMI): a randomised, double-blind trial",
     "link": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)00976-1/fulltext?rss=yes",
     "doi": "10.1016/S0140-6736(26)00976-1",
@@ -6041,31 +6065,6 @@
     "journal": "JACC",
     "date": "Nov 02, 2026",
     "date_ts": 1793596015.397218,
-    "tags": [
-      "Structural"
-    ],
-    "hot": false
-  },
-  {
-    "title": "TCT-1511 Incidence and Outcomes of Cardiogenic Shock After Commercial Transcatheter Tricuspid Valve Replacement: An Updated 202-Patient Single-Center Experience",
-    "link": "https://www.sciencedirect.com/science/article/pii/S0735109726096440?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "JACC",
-    "date": "Nov 02, 2026",
-    "date_ts": 1793596015.397181,
-    "tags": [
-      "Structural",
-      "Devices"
-    ],
-    "hot": false
-  },
-  {
-    "title": "TCT-1512 Comparative Outcomes of Transcatheter Tricuspid Valve Replacement Versus Edge-to-Edge Repair in Tricuspid Regurgitation: A Propensity-Matched Multicenter Analysis",
-    "link": "https://www.sciencedirect.com/science/article/pii/S0735109726096452?dgcid=rss_sd_all",
-    "doi": null,
-    "journal": "JACC",
-    "date": "Nov 02, 2026",
-    "date_ts": 1793596015.397141,
     "tags": [
       "Structural"
     ],
